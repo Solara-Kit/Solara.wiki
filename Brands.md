@@ -1,10 +1,73 @@
+
 # Brands Configuration
 
-The Solara approach focuses on organizing all dynamic configurations for each brand within a dedicated folder named after the brand's key. Upon initialization, Solara transfers these configurations into artifacts folders, which are then utilized by the target codebase. This method ensures efficient management and easy access to brand-specific settings.
+## Initialization
 
-The artifacts folders play a crucial role in this approach as they are Git-ignored. By keeping these folders out of version control, we can switch between brands without altering the Git status. This helps avoid conflicts, especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
+Upon initialization, as detailed in the [Getting Started](TODO) section, Solara generates a `solara/` folder in the project's root directory:
 
-After initialization using the `solara init` command, a `solara` folder is created in the project's root directory. Below is the file structure for each platform:
+```
+my_app/
+  └── solara/
+        └── brands/
+              ├── brands.json
+              ├── current_brand.json
+              └── INITIAL_BRAND_KEY_HERE
+```
+
+It's important to understand the approach used by Solara for managing dynamic configurations. Solara organizes all dynamic configurations for each brand within a dedicated folder named after the brand's key (e.g., `brand1/`). The brands, such as `brand1/`, `brand2/`, etc., are located inside the brands folder, all encapsulated in the `solara/` folder in the project's root directory.
+
+```
+my_app/
+  └── solara/
+        └── brands/
+              ├── brands.json
+              ├── current_brand.json
+              ├── brand1/
+              ├── brand2/
+              ├── brand3/
+              ├── brand4/
+              ├── key../
+              └── key../
+```
+
+Every brand is represented with a `key` and `name` in `solara/brands.json`:
+
+```json
+{
+    "brands": [
+        {
+            "key": "brand1",
+            "name": "Brand 1"
+        },
+        {
+            "key": "brand2",
+            "name": "Brand 2"
+        }
+    ]
+}
+```
+
+- **key**: A unique string for the brand. All brand-specific commands depend on this key. It must start with at least a letter and contain no spaces. The configurations are located in a folder with that key.
+
+- **name**: Used for identifying the brand within Solara only. It can contain spaces, numbers, or any symbol, and it is not used in the product app.
+
+This approach ensures efficient management and easy access to brand-specific settings.
+
+## Switching Brands
+
+Now that we understand the configuration approach, we need to know how to apply a specific brand's configurations in our codebase, allowing us to run that brand with all its specific settings. This process is called **Brand Switching** in the context of **Solara**.
+
+Upon switching, Solara performs the following important steps:
+
+- Generates the brand configuration classes and places them in the `artifacts` folders of the target project.
+- Moves the brand resources into the `artifacts` folders.
+- Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be referenced from the `artifacts` folder.
+
+By executing these steps, the codebase is prepared to run with the new brand configurations, including theme, app icons, brand name, and more.
+
+> The artifacts folders are crucial in this approach as they are Git-ignored. Keeping these folders out of version control allows for seamless switching between brands without altering the Git status. This helps avoid conflicts, especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
+
+Now, let’s take a closer look at the file structure for each platform.
 
 ### Android File Structure
 
@@ -22,23 +85,6 @@ solara/
 ```
 
 ### Common Configurations
-
-- **`brands.json`**: Holds the list of onboarded brands. It's used internally by Solara.
-
-```json
-{
-    "brands": [
-        {
-            "name": "Brand 1",
-            "key": "brand1"
-        },
-        {
-            "name": "Brand 2",
-            "key": "brand2"
-        }
-    ]
-}
-```
 
 - **`current_brand.json`**: Contains the key of the currently switched brand, used internally by Solara.
 
@@ -160,3 +206,8 @@ solara/
 - **`shared/`**: Contains configurations shared between iOS and Android platforms.
 
 - **`assets`**: Holds the Flutter assets. All contents of this folder are copied to the Flutter `/assets` folder when switching brands.
+
+---
+
+### Summary
+This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file structures are clearly outlined, facilitating easier implementation and understanding for developers.
