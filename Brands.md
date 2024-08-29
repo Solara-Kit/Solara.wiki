@@ -107,9 +107,9 @@ solara/
 - **`brand_config.json`**: Contains configurations for the brand. The content of this file is moved to an auto-generated file when switching brands. Basic configurations like `PRODUCT_NAME` are auto-added during generation.
 
 > The generated file based on the platform:
-> `BrandConfig.swift` for iOS
-> `BrandConfig.kt` for Android
-> `brand_config.dart` for Flutter. The class name is `BrandConfig`.
+> - `BrandConfig.swift` for iOS
+> - `BrandConfig.kt` for Android
+> - `brand_config.dart` for Flutter. The class name is `BrandConfig`.
 
 ### iOS Brand Configurations
 
