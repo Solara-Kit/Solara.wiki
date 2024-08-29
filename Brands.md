@@ -67,22 +67,9 @@ By executing these steps, the codebase is prepared to run with the new brand con
 
 > The artifacts folders are crucial in this approach as they are Git-ignored. Keeping these folders out of version control allows for seamless switching between brands without altering the Git status. This helps avoid conflicts, especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
 
+---
+
 Now, let’s take a closer look at the file structure for each platform.
-
-### Android File Structure
-
-```
-solara/
-  └── brands/
-      ├── brands.json
-      ├── current_brand.json
-      └── brand1/
-             ├── assets/
-             ├── brand_config.json
-             ├── ios_config.json
-             ├── signing.json
-             └── theme.json
-```
 
 ### Common Configurations
 
