@@ -2,7 +2,7 @@
 
 On this page, you'll find essential instructions to help you get started with Solara. For more detailed information, check out the following subpages:
 
-- **Brands**: A comprehensive documentation for the brands configurations.
+- [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Brands): A comprehensive documentation for the brands configurations.
 
 ## Getting Started
 
