@@ -1,6 +1,4 @@
-Here’s a refined version of your content, enhancing clarity and organization while maintaining all key details:
-
----
+# Brands Configuration
 
 The Solara approach focuses on organizing all dynamic configurations for each brand within a dedicated folder named after the brand's key. Upon initialization, Solara transfers these configurations into artifacts folders, which are then utilized by the target codebase. This method ensures efficient management and easy access to brand-specific settings.
 
