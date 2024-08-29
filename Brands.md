@@ -159,6 +159,8 @@ solara/
   }
   ```
 
+---
+
 ### Flutter Brand Configurations
 
 ```
