@@ -2,7 +2,43 @@
 
 On this page, you'll find essential instructions to help you get started with Solara. For more detailed information, check out the following subpages:
 
-- **Getting Started**: An introduction to the fundamental usage of Solara.
-- **Approach**: An overview of the principles and methodologies behind Solara.
-- **Development**: Guidelines on how you can contribute to the project.
+- **Brands**: A comprehensive documentation for the brands configurations.
 
+## Getting Started
+
+To get started with Solara, you'll first need to initialize it. Follow these steps:
+
+1. **Install the gem** (see the Installation section below).
+2. **Run the initialization command**:
+
+   ```bash
+   solara init
+   ```
+
+> After running the command, a new folder `solara` will be added to the root project. For more details, check the [Approach](https://github.com/Solara-Toolkit/Solara/wiki/Approach) in the Wiki.
+
+---
+
+## Installation
+
+Add this line to your application's Gemfile:
+
+```ruby
+gem 'solara'
+```
+
+Then execute:
+
+```bash
+$ bundle install
+```
+
+Or install it yourself as:
+
+```bash
+$ gem install solara
+```
+
+--- 
+
+Feel free to explore the Wiki for more information on using Solara effectively!
