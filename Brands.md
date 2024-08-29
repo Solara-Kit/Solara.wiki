@@ -2,8 +2,7 @@
 
 ## Initialization
 
-Upon initialization, as detailed in the [Getting Started](TODO) section, Solara generates a `solara/` folder in the
-project's root directory:
+Upon initialization, as detailed in the [Getting Started](TODO) section, Solara generates a `solara/` folder in the project's root directory:
 
 ```
 my_app/
@@ -14,10 +13,7 @@ my_app/
               └── INITIAL_BRAND_KEY_HERE
 ```
 
-It's important to understand the approach used by Solara for managing dynamic configurations. Solara organizes all
-dynamic configurations for each brand within a dedicated folder named after the brand's key (e.g., `brand1/`). The
-brands, such as `brand1/`, `brand2/`, etc., are located inside the brands folder, all encapsulated in the `solara/`
-folder in the project's root directory.
+It's important to understand the approach used by Solara for managing dynamic configurations. Solara organizes all dynamic configurations for each brand within a dedicated folder named after the brand's key (e.g., `brand1/`). The brands, such as `brand1/`, `brand2/`, etc., are located inside the brands folder, all encapsulated in the `solara/` folder in the project's root directory.
 
 ```
 my_app/
@@ -50,44 +46,33 @@ Every brand is represented with a `key` and `name` in `solara/brands.json`:
 }
 ```
 
-- **key**: A unique string for the brand. All brand-specific commands depend on this key. It must start with at least a
-  letter and contain no spaces. The configurations are located in a folder with that key.
+- **key**: A unique string for the brand. All brand-specific commands depend on this key. It must start with at least a letter and contain no spaces. The configurations are located in a folder with that key.
 
-- **name**: Used for identifying the brand within Solara only. It can contain spaces, numbers, or any symbol, and it is
-  not used in the product app.
+- **name**: Used for identifying the brand within Solara only. It can contain spaces, numbers, or any symbol, and it is not used in the product app.
 
 This approach ensures efficient management and easy access to brand-specific settings.
 
 ## Switching Brands
 
-Now that we understand the configuration approach, we need to know how to apply a specific brand's configurations in our
-codebase, allowing us to run that brand with all its specific settings. This process is called **Brand Switching** in
-the context of **Solara**.
+Now that we understand the configuration approach, we need to know how to apply a specific brand's configurations in our codebase, allowing us to run that brand with all its specific settings. This process is called **Brand Switching** in the context of **Solara**.
 
 Upon switching, Solara performs the following important steps:
 
 - Generates the brand configuration classes and places them in the `artifacts` folders of the target project.
 - Moves the brand resources into the `artifacts` folders.
-- Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be
-  referenced from the `artifacts` folder.
+- Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be referenced from the `artifacts` folder.
 
-By executing these steps, the codebase is prepared to run with the new brand configurations, including theme, app icons,
-brand name, and more.
+By executing these steps, the codebase is prepared to run with the new brand configurations, including theme, app icons, brand name, and more.
 
-> The artifacts folders are crucial in this approach as they are Git-ignored. Keeping these folders out of version
-> control allows for seamless switching between brands without altering the Git status. This helps avoid conflicts,
-> especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
+> The artifacts folders are crucial in this approach as they are Git-ignored. Keeping these folders out of version control allows for seamless switching between brands without altering the Git status. This helps avoid conflicts, especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
 
 ---
 
 ## Configurations Injection Approach
 
-Solara doesn't hardcode the configurations of the brand in the target code. Instead, it references the dybamic
-configurations from the aut-generated files.
-Let's explain this with an example in Android and another in iOS.
+Solara doesn't hardcode the configurations of the brand in the target code. Instead, it references the dynamic configurations from the auto-generated files. Let's explain this with an example in Android and another in iOS.
 
-- In Android, the generated dynamic configurations are located in `artifacts/brand.properties`. And when we need to
-  change a configuration such as `applicationId`, Solara generates this to reference the configurations from `brand.properties`.
+- In Android, the generated dynamic configurations are located in `artifacts/brand.properties`. When we need to change a configuration such as `applicationId`, Solara generates this to reference the configurations from `brand.properties`.
 
 ```groovy
 defaultConfig {
@@ -97,8 +82,7 @@ defaultConfig {
 }
 ```
 
-- In iOS, the generated dynamic configurations are located in `Artifacts/Brand.xcconfig`. This config is set as the base config for all Xcode configurations.
-And when we need to change a configuration such as `PRODUCT_BUNDLE_IDENTIFIER`, Solara generates this to reference the configurations from `Brand.xcconfig`.
+- In iOS, the generated dynamic configurations are located in `Artifacts/Brand.xcconfig`. This config is set as the base config for all Xcode configurations. When we need to change a configuration such as `PRODUCT_BUNDLE_IDENTIFIER`, Solara generates this to reference the configurations from `Brand.xcconfig`.
 
 ```xcode
 config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIER)'
@@ -106,7 +90,7 @@ config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIE
 
 ---
 
-Now, let’s take a closer look at the file structure for each platform.
+## File Structure Overview
 
 ### Common Configurations
 
@@ -128,18 +112,17 @@ Now, let’s take a closer look at the file structure for each platform.
   }
   ```
 
-- **`brand_config.json`**: Contains configurations for the brand. The content of this file is moved to an auto-generated
-  file when switching brands. Basic configurations like `PRODUCT_NAME` are auto-added during generation.
+- **`brand_config.json`**: Contains configurations for the brand. The content of this file is moved to an auto-generated file when switching brands. Basic configurations like `PRODUCT_NAME` are auto-added during generation.
 
 > The generated file based on the platform:
 > - `BrandConfig.swift` for iOS
 > - `BrandConfig.kt` for Android
-> - `brand_config.dart` for Flutter. The class name is `BrandConfig`.
+> - `brand_config.dart` for Flutter  
+> The class name is `BrandConfig`.
 
 ### iOS Brand Configurations
 
-- **`assets`**: Holds the iOS assets, including `AppIcon.appiconset`, `LaunchImage.imageset`, etc. All contents of this
-  folder are copied to the iOS `Assets` folder when switching brands.
+- **`assets`**: Holds the iOS assets, including `AppIcon.appiconset`, `LaunchImage.imageset`, etc. All contents of this folder are copied to the iOS `Assets` folder when switching brands.
 
 - **`ios_config.json`**: Contains basic configuration for the iOS app.
 
@@ -171,8 +154,7 @@ solara/
             └── theme.json
 ```
 
-- **`assets`**: Holds the Android assets. All contents of this folder are copied to the Android `src/main/assets` folder
-  when switching brands.
+- **`assets`**: Holds the Android assets. All contents of this folder are copied to the Android `src/main/assets` folder when switching brands.
 
 - **`res`**: Contains Android resources, which may include directories like `mipmap`, `drawable`, etc.
 
@@ -233,12 +215,10 @@ solara/
 
 - **`shared/`**: Contains configurations shared between iOS and Android platforms.
 
-- **`assets`**: Holds the Flutter assets. All contents of this folder are copied to the Flutter `/assets` folder when
-  switching brands.
+- **`assets`**: Holds the Flutter assets. All contents of this folder are copied to the Flutter `/assets` folder when switching brands.
 
 ---
 
 ### Summary
 
-This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file
-structures are clearly outlined, facilitating easier implementation and understanding for developers.
+This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file structures are clearly outlined, facilitating easier implementation and understanding for developers.
