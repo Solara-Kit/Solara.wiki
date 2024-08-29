@@ -67,7 +67,7 @@ By executing these steps, the codebase is prepared to run with the new brand con
 
 > The artifacts folders are crucial in this approach as they are Git-ignored. Keeping these folders out of version control allows for seamless switching between brands without altering the Git status. This helps avoid conflicts, especially in team environments with multiple developers, ensuring a smoother collaborative workflow.
 
-</br>---
+---
 
 Now, let’s take a closer look at the file structure for each platform.
 
@@ -114,7 +114,7 @@ Now, let’s take a closer look at the file structure for each platform.
   }
   ```
 
-</br>---
+---
 
 ### Android Brand Configurations
 
@@ -159,7 +159,7 @@ solara/
   }
   ```
 
-</br>---
+---
 
 ### Flutter Brand Configurations
 
@@ -195,7 +195,7 @@ solara/
 
 - **`assets`**: Holds the Flutter assets. All contents of this folder are copied to the Flutter `/assets` folder when switching brands.
 
-</br>---
+---
 
 ### Summary
 This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file structures are clearly outlined, facilitating easier implementation and understanding for developers.
