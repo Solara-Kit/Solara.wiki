@@ -33,6 +33,7 @@ or
 ```bash
 solara dashboard -p 8001
 ```
+---
 
 ## Onboarding a New Brand
 
@@ -92,6 +93,7 @@ or
 ```bash
 solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 ```
+---
 
 ## Offboarding a Brand
 
@@ -145,6 +147,7 @@ or
 ```bash
 solara offboard -k YOUR_BRAND_KEY
 ```
+---
 
 ## Switching Brands
 
@@ -190,8 +193,9 @@ or
 ```bash
 solara switch -k YOUR_BRAND_KEY
 ```
+---
 
-### Run Doctor
+### Doctor
 
 This feature automatically detects issues in application or brand configurations, performing health checks to ensure
 optimal conditions.
@@ -230,6 +234,7 @@ or
 ```bash
 solara doctor -k YOUR_BRAND_KEY
 ```
+---
 
 ## Global Options
 
