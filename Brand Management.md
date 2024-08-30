@@ -174,13 +174,14 @@ Execute the following command
 
 ```bash
     solara dashboard
+```
 
 ### A Brand Management Dashboard
 
 Execute the following command
 
 ```bash
-    solara dashboard --brand_key YOUR_BRAND_KEY
+solara dashboard --brand_key YOUR_BRAND_KEY
 ```
 
 or
