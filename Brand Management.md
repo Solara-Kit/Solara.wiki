@@ -1,183 +1,174 @@
 # Brand Management
 
-## Onboard a New Brand
+## Onboarding a New Brand
 
-You can onboard a new brand either through
+You can onboard a new brand using one of the following methods:
 
-- [Solara Dashboard](#onbboard-with-solara-dashboard)
-- [Terminal](#onbboard-with-terminal)
+- [Solara Dashboard](#onboard-with-solara-dashboard)
+- [Terminal](#onboard-with-terminal)
 
-### Onbboard With Solara Dashboard
+### Onboard With Solara Dashboard
 
-1. **Access Solara Dashboard**: Execute this command in the terminal at the root of your project.
+1. **Access Solara Dashboard**: Run the following command in your terminal at the root of your project:
 
     ```bash
-        solara dashboard
-
+    solara dashboard
     ```
-2. **Add Brand**: Click **+ Add** button
+
+2. **Add Brand**: Click the **+ Add** button.
 
    <br>
    <p align="center">
      <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
-     <br/>
    </p>
    <br>
 
-3. **Brand Form**: Now enter the key and name of the new brand then click **Add Brand**
+3. **Brand Form**: Enter the key and name of the new brand, then click **Add Brand**.
 
    <br>
    <p align="center">
      <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="600"/>
-     <br/>
    </p>
    <br>
 
-4. **Brand Settings**: now you can set the settings of the new brand in the **Brand Managment** page after clicking on
-   the brand.
+4. **Brand Settings**: Configure the new brand settings on the **Brand Management** page by clicking on the brand.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Onboard Brand" width="600"/>
-     <br/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="600"/>
    </p>
    <br>
 
-### Onbboard With Terminal
+### Onboard With Terminal
 
-Execute the following command in terminal and follow the steps
+Execute the following command in your terminal and follow the prompts:
 
 ```bash
-    solara onboard
+solara onboard
 ```
 
-Alternatively, you can specify the brand details as follows
+Alternatively, specify brand details directly:
 
 ```bash
-    solara onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_KEY
+solara onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME
 ```
 
 or
 
 ```bash
-    solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_KEY
+solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 ```
 
-### Offboard a Brand
+## Offboarding a Brand
 
-You can offboard a brand either through
+You can offboard a brand using one of the following methods:
 
 - [Solara Dashboard](#offboard-with-solara-dashboard)
 - [Terminal](#offboard-with-terminal)
 
 ### Offboard With Solara Dashboard
 
-1. **Add Brand**: Click the overflow button (3 vertical dots)
+1. **Open Brand Options**: Click the overflow button (three vertical dots).
 
-    <br>
-    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Onboard Brand" width="600"/>
-     <br/>
-    </p>
-    <br>
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
+   </p>
+   <br>
 
-2. **Offboard Option**: Click on **Offboard** option.
+2. **Select Offboard**: Click the **Offboard** option.
 
-    <br>
-    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Onboard Brand" width="600"/>
-     <br/>
-    </p>
-    <br>
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Offboard Option" width="600"/>
+   </p>
+   <br>
 
-3. **Confirm Offboarding**: A dialog will ask for the confirmation, click confirm to proceed.
+3. **Confirm Offboarding**: A confirmation dialog will appear; click **Confirm** to proceed.
 
-    <br>
-    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Onboard Brand" width="600"/>
-     <br/>
-    </p>
-    <br>
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Confirm Offboard" width="600"/>
+   </p>
+   <br>
 
 ### Offboard With Terminal
 
-Execute the following command in terminal and follow the steps
+Execute the following command in your terminal and follow the prompts:
 
 ```bash
-    solara offboard
+solara offboard
 ```
 
-Alternatively, you can specify the brand key as follows
+Alternatively, specify the brand key directly:
 
 ```bash
-    solara offboard --brand_key YOUR_BRAND_KEY
+solara offboard --brand_key YOUR_BRAND_KEY
 ```
 
 or
 
 ```bash
-    solara offboard -k YOUR_BRAND_KEY
+solara offboard -k YOUR_BRAND_KEY
 ```
 
-### Switch to a Brand
+## Switching Brands
 
-Switching is important
+Switching is essential when:
 
-- If you need to move from a brand to another brand
-- Or if you have upadted the brand configuration and need to apply the changes to the project.
+- Moving between brands
+- Updating brand configurations to apply changes
 
-You can onboard a new brand either through
+You can switch brands using one of the following methods:
 
 - [Solara Dashboard](#switch-with-dashboard)
 - [Terminal](#switch-with-terminal)
 
 ### Switch With Dashboard
 
-Click on **Switch** button
+Click the **Switch** button.
 
 <br>
 <p align="center">
- <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Onboard Brand" width="600"/>
- <br/>
+ <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Switch Brand" width="600"/>
 </p>
 <br>
 
-> On changing the brand configurations through **Brand Management** page, **Apply Changes** button is displayed. This
-> button is switching to the current brand behind the scenes
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand.
 
 ### Switch With Terminal
 
-Execute the following command in terminal and follow the steps
+Execute the following command in your terminal and follow the prompts:
 
 ```bash
-    solara switch
+solara switch
 ```
 
-Alternatively, you can specify the brand key as follows
+Alternatively, specify the brand key:
 
 ```bash
-    solara switch --brand_key YOUR_BRAND_KEY
+solara switch --brand_key YOUR_BRAND_KEY
 ```
 
 or
 
 ```bash
-    solara switch -k YOUR_BRAND_KEY
+solara switch -k YOUR_BRAND_KEY
 ```
 
-## Open Dashboard
+## Accessing the Dashboard
 
 ### Brands Management Dashboard
 
-Execute the following command
+Run the following command:
 
 ```bash
-    solara dashboard
+solara dashboard
 ```
 
-### A Brand Management Dashboard
+### A Specific Brand Management Dashboard
 
-Execute the following command
+Run the following command:
 
 ```bash
 solara dashboard --brand_key YOUR_BRAND_KEY
@@ -186,76 +177,76 @@ solara dashboard --brand_key YOUR_BRAND_KEY
 or
 
 ```bash
-    solara dashboard --k YOUR_BRAND_KEY
+solara dashboard --k YOUR_BRAND_KEY
 ```
 
-> The Dashboard is working on the local host with port **8000* by default. If you need to change the port you can add
-`port` option `solara dashboard --port 8001` or `solara dashboard -p 8001`, you can select any port number as needed.
+> The dashboard operates on localhost at port **8000** by default. To change the port, use the `--port` option:
+
+```bash
+solara dashboard --port 8001
+```
+
+or
+
+```bash
+solara dashboard -p 8001
+```
 
 ### Run Doctor
 
-This powerful feature automatically detects issues in application or brand configurations, running health checks every
-time you use Solara. This is nsuring
-that your brands remain in optimal condition and reducing potential problems before they arise.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
 
-You can run **Doctor** either through
+You can run **Doctor** using one of the following methods:
 
 - [Solara Dashboard](#doctor-with-dashboard)
 - [Terminal](#doctor-with-terminal)
 
 ### Doctor With Dashboard
 
-Click **Doctor** option
+Click the **Doctor** option.
 
 <br>
-    <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Onboard Brand" width="600"/>
-    <br/>
-    </p>
+<p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Doctor Option" width="600"/>
+</p>
 <br>
 
 ### Doctor With Terminal
 
-#### Running Doctor For All Brands
+#### Running Doctor for All Brands
 
 ```bash
-    solara doctor
+solara doctor
 ```
 
-#### Running Doctor For a Specific Brand
+#### Running Doctor for a Specific Brand
 
 ```bash
-    solara doctor --brand_key YOUR_BRAND_KEY
+solara doctor --brand_key YOUR_BRAND_KEY
 ```
 
 or
 
 ```bash
-    solara doctor -k YOUR_BRAND_KEY
+solara doctor -k YOUR_BRAND_KEY
 ```
-
----
 
 ## Global Options
 
-- `--verbose` or `-v`: Run verbosely (default: false)
+- `--verbose` or `-v`: Run in verbose mode (default: false). To see detailed output, include this option.
 
-If you need to see all details of what Solar sis doing, you can add `--verbose` or `-v` option.
-
-#### Switch without verbose
+### Example: Switch Without Verbose
 
 <br>
-    <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Onboard Brand" width="600"/>
-    <br/>
-    </p>
+<p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Switch Verbose False" width="600"/>
+</p>
 <br>
 
-#### Switch with verbose
+### Example: Switch With Verbose
 
 <br>
-    <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Onboard Brand" width="600"/>
-    <br/>
-    </p>
+<p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Switch Verbose True" width="600"/>
+</p>
 <br>
