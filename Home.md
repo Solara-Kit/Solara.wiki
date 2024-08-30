@@ -2,59 +2,61 @@
 
 ## Wiki Index
 
-- [Getting Started](#getting-started) the essential instructions to help you get started with Solara.
-
-- [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Brands)  A comprehensive documentation for the brands configurations.
+- [Getting Started](#getting-started): Essential instructions to help you get started with Solara.
+- [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configurations.
+- [Brand Managment](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management): Comprehensive documentation for the brand management.
 
 ---
 
 ## Getting Started
 
-To get started with Solara, you'll first need to initialize it. Follow these steps:
+To begin using Solara, follow these steps:
 
-1. **Install the gem** (see the [Installation](#installation) section below).
-2. **Run the initialization command**:
+1. **Install the Gem**: See the [Installation](#installation) section below for details.
+
+2. **Run the Initialization Command**:
 
    ```bash
    solara init
    ```
 
-   > After running the command, a new folder `solara` will be added to the root project. For more details, check the [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
+   > After executing this command, a new folder named `solara` will be created in the root of your project. For more details, refer to the [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
 
-3. The **Brand Dashboard** will be opened after running the `init` command. Update the brands configurations as per your needs. Then hit `Apply Changes`
+3. **Access the Brand Dashboard**: The dashboard will open automatically after initialization. Update the brand configurations as needed, then click `Apply Changes`.
 
-<br>
+   <br>
 
    <p align="center">
      <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Configuration Settings" width="600"/>
      <br/>
    </p>
 
-<br>
-4. Install the app on the target simulator or device.
+   <br>
+
+4. **Install the App**: Deploy the app on your target simulator or device.
 
 ---
 
 ## Installation
 
-Add this line to your application's Gemfile:
+To install Solara, add the following line to your application's Gemfile:
 
-   ```bash
-   gem 'solara'
-   ```
+```ruby
+gem 'solara'
+```
 
 Then execute:
 
-   ```bash
-   $ bundle install
-   ```
+```bash
+$ bundle install
+```
 
-Or install it yourself as:
+Alternatively, you can install it directly using:
 
-   ```bash
-   $ gem install solara
-   ```
+```bash
+$ gem install solara
+```
 
---- 
+---
 
-Feel free to explore the Wiki for more information on using Solara effectively!
+Explore the Wiki for more information on effectively using Solara! If you have any questions or need further assistance, feel free to reach out.
