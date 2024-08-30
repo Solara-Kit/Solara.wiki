@@ -1,10 +1,20 @@
+
 # Brand Configuration
+
+## Index
+- [Initialization](#initialization)
+- [Switching Brands](#switching-brands)
+- [Configurations Injection Approach](#configurations-injection-approach)
+- [File Structure Overview](#file-structure-overview)
+  - [Common Configurations](#common-configurations)
+  - [iOS Brand Configurations](#ios-brand-configurations)
+  - [Android Brand Configurations](#android-brand-configurations)
+  - [Flutter Brand Configurations](#flutter-brand-configurations)
+- [Summary](#summary)
 
 ## Initialization
 
 Upon initialization, as detailed in the [Getting Started](https://github.com/Solara-Toolkit/Solara/wiki) section, Solara generates a `solara/` folder in the project's root directory:
-
-```
 my_app/
   └── solara/
         └── brands/
@@ -222,3 +232,4 @@ solara/
 ### Summary
 
 This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file structures are clearly outlined, facilitating easier implementation and understanding for developers.
+```
