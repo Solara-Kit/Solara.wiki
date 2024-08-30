@@ -166,7 +166,7 @@ or
     solara switch -k YOUR_BRAND_KEY
 ```
 
-### Open Dashboard
+## Open Dashboard
 
 ### Brands Management Dashboard
 
