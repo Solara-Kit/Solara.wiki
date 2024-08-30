@@ -134,7 +134,7 @@ Click the **Switch** button.
 </p>
 <br>
 
-> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand.
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand to apply the new changes.
 
 ### Switch With Terminal
 
