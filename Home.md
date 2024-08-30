@@ -4,19 +4,22 @@ On this page, you'll find essential instructions to help you get started with So
 
 - [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Brands)  A comprehensive documentation for the brands configurations.
 
+---
+
 ## Getting Started
 
 To get started with Solara, you'll first need to initialize it. Follow these steps:
 
-1. **Install the gem** (see the Installation section below).
+1. **Install the gem** (see the [Installation](#installation) section below).
 2. **Run the initialization command**:
 
    ```bash
    solara init
    ```
 
-> After running the command, a new folder `solara` will be added to the root project. For more details, check the [Approach](https://github.com/Solara-Toolkit/Solara/wiki/Approach) in the Wiki.
+   > After running the command, a new folder `solara` will be added to the root project. For more details, check the [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
 
+3. Update the brands configurations as per your needs. Then
 ---
 
 ## Installation
