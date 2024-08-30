@@ -195,7 +195,7 @@ solara switch -k YOUR_BRAND_KEY
 ```
 ---
 
-### Doctor
+## Doctor
 
 This feature automatically detects issues in application or brand configurations, performing health checks to ensure
 optimal conditions.
