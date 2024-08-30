@@ -1,7 +1,6 @@
 # Welcome to the Solara Wiki!
 
 ## Wiki Index
-On this page, you'll find essential instructions to help you get started with Solara. For more detailed information, check out the following subpages:
 
 - [Getting Started](#getting-started) the essential instructions to help you get started with Solara.
 
