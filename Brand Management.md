@@ -17,6 +17,9 @@
 - [Doctor](#doctor)
   - [Doctor With Dashboard](#doctor-with-dashboard)
   - [Doctor With Terminal](#doctor-with-terminal)
+- [Terminal Aliases](#terminal-aliases)
+  - [Aliases With Dashboard](#aliases-with-dashboard)
+  - [Aliases With README.md](#aliases-with-readmemd)
 - [Global Options](#global-options)
 
 ---
@@ -259,6 +262,59 @@ or
 ```bash
 solara doctor -k YOUR_BRAND_KEY
 ```
+
+---
+
+## Terminal Aliases
+
+For easy CLI usage, Solara generates terminal aliases for Solara commands.
+
+You can browse **Terminal Aliases** using one of the following methods:
+
+- [Solara Dashboard](#aliases-with-dashboard)
+- [README.md](#aliases-with-readmemd)
+
+### Aliases With Dashboard
+
+1. **Open Brand Options**: Click the overflow button (three vertical dots).
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
+   </p>
+   <br>
+
+2. **Select Terminal Aliases**: Click the **Terminal Aliases** option.
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/terminal_aliases.png?raw=true" alt="Terminal Aliases" width="600"/>
+   </p>
+   <br>
+
+### Aliases With README.md
+
+Navigate to `/solara/.solara/aliases/README.md` and you'll find all available aliases. For example:
+
+```markdown
+# Aliases
+
+This document provides an overview of all available aliases.
+
+## Common Aliases
+
+- `solara_dashboard`
+- `solara_doctor`
+
+## brand1
+
+- `solara_offboard_brand1`
+- `solara_switch_brand1`
+- `solara_doctor_brand1`
+- `solara_dashboard_brand1`
+```
+
+> `.solara/` may be hidden. To show, use `Command + Shift + .` (for Mac) or `Ctrl + H` (for Linux).
 
 ---
 
