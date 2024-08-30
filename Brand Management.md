@@ -33,7 +33,8 @@ You can onboard a new brand either through
    </p>
    <br>
 
-4. **Brand Settings**: now you can set the settings of the new brand in the **Brand Managment** page after clicking on the brand.
+4. **Brand Settings**: now you can set the settings of the new brand in the **Brand Managment** page after clicking on
+   the brand.
 
    <br>
    <p align="center">
@@ -42,7 +43,6 @@ You can onboard a new brand either through
    </p>
    <br>
 
-
 ### Onbboard With Terminal
 
 Execute the following command in terminal and follow the steps
@@ -50,7 +50,6 @@ Execute the following command in terminal and follow the steps
 ```bash
     solara onboard
 ```
-
 
 Alternatively, you can specify the brand details as follows
 
@@ -108,7 +107,6 @@ Execute the following command in terminal and follow the steps
     solara offboard
 ```
 
-
 Alternatively, you can specify the brand key as follows
 
 ```bash
@@ -124,6 +122,7 @@ or
 ### Switch to a Brand
 
 Switching is important
+
 - If you need to move from a brand to another brand
 - Or if you have upadted the brand configuration and need to apply the changes to the project.
 
@@ -143,7 +142,8 @@ Click on **Switch** button
 </p>
 <br>
 
-> On changing the brand configurations through **Brand Management** page, **Apply Changes** button is displayed. This button is switching to the current brand behind the scenes
+> On changing the brand configurations through **Brand Management** page, **Apply Changes** button is displayed. This
+> button is switching to the current brand behind the scenes
 
 ### Switch With Terminal
 
@@ -154,7 +154,6 @@ Execute the following command in terminal and follow the steps
 ```
 
 Alternatively, you can specify the brand key as follows
-
 
 ```bash
     solara switch --brand_key YOUR_BRAND_KEY
@@ -190,20 +189,73 @@ or
     solara dashboard --k YOUR_BRAND_KEY
 ```
 
-> The Dashboard is working on the local host with port **8000* by default. If you need to change the port you can add `port` option `solara dashboard --port 8001` or `solara dashboard -p 8001`, you can select any port number as needed.
+> The Dashboard is working on the local host with port **8000* by default. If you need to change the port you can add
+`port` option `solara dashboard --port 8001` or `solara dashboard -p 8001`, you can select any port number as needed.
 
 ### Run Doctor
 
+This powerful feature automatically detects issues in application or brand configurations, running health checks every
+time you use Solara. This is nsuring
+that your brands remain in optimal condition and reducing potential problems before they arise.
+
+You can run **Doctor** either through
+
+- [Solara Dashboard](#doctor-with-dashboard)
+- [Terminal](#doctor-with-terminal)
+
+### Doctor With Dashboard
+
+Click **Doctor** option
+
+<br>
+    <p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Onboard Brand" width="600"/>
+    <br/>
+    </p>
+<br>
+
+### Doctor With Terminal
+
+#### Running Doctor For All Brands
+
 ```bash
-    solara doctor [--brand_key YOUR_BRAND_KEY]
+    solara doctor
+```
+
+#### Running Doctor For a Specific Brand
+
+```bash
+    solara doctor --brand_key YOUR_BRAND_KEY
 ```
 
 or
 
 ```bash
-    solara doctor [-k YOUR_BRAND_KEY]
+    solara doctor -k YOUR_BRAND_KEY
 ```
+
+---
 
 ## Global Options
 
 - `--verbose` or `-v`: Run verbosely (default: false)
+
+If you need to see all details of what Solar sis doing, you can add `--verbose` or `-v` option.
+
+#### Switch without verbose
+
+<br>
+    <p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Onboard Brand" width="600"/>
+    <br/>
+    </p>
+<br>
+
+#### Switch with verbose
+
+<br>
+    <p align="center">
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Onboard Brand" width="600"/>
+    <br/>
+    </p>
+<br>
