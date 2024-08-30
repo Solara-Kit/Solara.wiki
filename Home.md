@@ -19,7 +19,8 @@ To get started with Solara, you'll first need to initialize it. Follow these ste
 
    > After running the command, a new folder `solara` will be added to the root project. For more details, check the [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
 
-3. Update the brands configurations as per your needs. Then
+3. The brand dashboard will be opened after running the `init` command. Update the brands configurations as per your needs. Then hit `Apply Changes`
+4. Install the app on the target simulator or device.
 ---
 
 ## Installation
