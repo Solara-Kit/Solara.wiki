@@ -1,5 +1,41 @@
 # Brand Management
 
+## Accessing the Dashboard
+
+### Brands Management Dashboard
+
+Run the following command:
+
+```bash
+solara dashboard
+```
+
+### A Specific Brand Management Dashboard
+
+Run the following command:
+
+```bash
+solara dashboard --brand_key YOUR_BRAND_KEY
+```
+
+or
+
+```bash
+solara dashboard --k YOUR_BRAND_KEY
+```
+
+> The dashboard operates on localhost at port **8000** by default. To change the port, use the `--port` option:
+
+```bash
+solara dashboard --port 8001
+```
+
+or
+
+```bash
+solara dashboard -p 8001
+```
+
 ## Onboarding a New Brand
 
 You can onboard a new brand using one of the following methods:
@@ -134,7 +170,8 @@ Click the **Switch** button.
 </p>
 <br>
 
-> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand to apply the new changes.
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
+> facilitating the switch to the current brand to apply the new changes.
 
 ### Switch With Terminal
 
@@ -156,45 +193,10 @@ or
 solara switch -k YOUR_BRAND_KEY
 ```
 
-## Accessing the Dashboard
-
-### Brands Management Dashboard
-
-Run the following command:
-
-```bash
-solara dashboard
-```
-
-### A Specific Brand Management Dashboard
-
-Run the following command:
-
-```bash
-solara dashboard --brand_key YOUR_BRAND_KEY
-```
-
-or
-
-```bash
-solara dashboard --k YOUR_BRAND_KEY
-```
-
-> The dashboard operates on localhost at port **8000** by default. To change the port, use the `--port` option:
-
-```bash
-solara dashboard --port 8001
-```
-
-or
-
-```bash
-solara dashboard -p 8001
-```
-
 ### Run Doctor
 
-This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure
+optimal conditions.
 
 You can run **Doctor** using one of the following methods:
 
