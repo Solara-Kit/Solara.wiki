@@ -1,5 +1,3 @@
-# Brand Management
-
 ## Accessing the Dashboard
 
 ### Brands Management Dashboard
