@@ -4,7 +4,7 @@
 ## Index
 - [Initialization](#initialization)
 - [Switching Brands](#switching-brands)
-- [Configurations Injection Approach](#configurations-injection-approach)
+- [Configuration Injection Approach](#configurations-injection-approach)
 - [File Structure Overview](#file-structure-overview)
   - [Common Configurations](#common-configurations)
   - [iOS Brand Configurations](#ios-brand-configurations)
@@ -80,7 +80,7 @@ By executing these steps, the codebase is prepared to run with the new brand con
 
 ---
 
-## Configurations Injection Approach
+## Configuration Injection Approach
 
 Solara doesn't hardcode the configurations of the brand in the target code. Instead, it references the dynamic configurations from the auto-generated files. Let's explain this with an example in Android and another in iOS.
 
