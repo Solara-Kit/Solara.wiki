@@ -81,7 +81,7 @@ You can onboard a new brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="800"/>
    </p>
    <br>
 
@@ -89,7 +89,7 @@ You can onboard a new brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="800"/>
    </p>
    <br>
 
@@ -97,7 +97,7 @@ You can onboard a new brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="800"/>
    </p>
    <br>
 
@@ -136,7 +136,7 @@ You can offboard a brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="800"/>
    </p>
    <br>
 
@@ -144,7 +144,7 @@ You can offboard a brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Offboard Option" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Offboard Option" width="800"/>
    </p>
    <br>
 
@@ -152,7 +152,7 @@ You can offboard a brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Confirm Offboard" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Confirm Offboard" width="800"/>
    </p>
    <br>
 
@@ -196,7 +196,7 @@ Click the **Switch** button.
 
 <br>
 <p align="center">
- <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Switch Brand" width="600"/>
+ <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Switch Brand" width="800"/>
 </p>
 <br>
 
@@ -239,7 +239,7 @@ Click the **Doctor** option.
 
 <br>
 <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Doctor Option" width="600"/>
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Doctor Option" width="800"/>
 </p>
 <br>
 
@@ -280,7 +280,7 @@ You can browse **Terminal Aliases** using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brand Options" width="800"/>
    </p>
    <br>
 
@@ -288,7 +288,7 @@ You can browse **Terminal Aliases** using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/terminal_aliases.png?raw=true" alt="Terminal Aliases" width="600"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/terminal_aliases.png?raw=true" alt="Terminal Aliases" width="800"/>
    </p>
    <br>
 
@@ -326,7 +326,7 @@ This document provides an overview of all available aliases.
 
 <br>
 <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Switch Verbose False" width="600"/>
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Switch Verbose False" width="800"/>
 </p>
 <br>
 
@@ -334,6 +334,6 @@ This document provides an overview of all available aliases.
 
 <br>
 <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Switch Verbose True" width="600"/>
+    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Switch Verbose True" width="800"/>
 </p>
 <br>
