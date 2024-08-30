@@ -100,6 +100,8 @@ defaultConfig {
 config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIER)'
 ```
 
+> `$(PRODUCT_BUNDLE_IDENTIFIER)` is referring to value from `Brand.xcconfig`.
+
 ---
 
 ## File Structure Overview
