@@ -25,12 +25,10 @@ To begin using Solara, follow these steps:
 3. **Access the Brand Dashboard**: The dashboard will open automatically after initialization. Update the brand configurations as needed, then click `Apply Changes`.
 
    <br>
-
    <p align="center">
      <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Configuration Settings" width="600"/>
      <br/>
    </p>
-
    <br>
 
 4. **Install the App**: Deploy the app on your target simulator or device.
