@@ -1,3 +1,26 @@
+# Brand Management
+
+## Index
+
+- [Accessing the Dashboard](#accessing-the-dashboard)
+  - [Brands Management Dashboard](#brands-management-dashboard)
+  - [A Specific Brand Management Dashboard](#a-specific-brand-management-dashboard)
+- [Onboarding a New Brand](#onboarding-a-new-brand)
+  - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
+  - [Onboard With Terminal](#onboard-with-terminal)
+- [Offboarding a Brand](#offboarding-a-brand)
+  - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
+  - [Offboard With Terminal](#offboard-with-terminal)
+- [Switching Brands](#switching-brands)
+  - [Switch With Dashboard](#switch-with-dashboard)
+  - [Switch With Terminal](#switch-with-terminal)
+- [Doctor](#doctor)
+  - [Doctor With Dashboard](#doctor-with-dashboard)
+  - [Doctor With Terminal](#doctor-with-terminal)
+- [Global Options](#global-options)
+
+---
+
 ## Accessing the Dashboard
 
 ### Brands Management Dashboard
@@ -33,6 +56,7 @@ or
 ```bash
 solara dashboard -p 8001
 ```
+
 ---
 
 ## Onboarding a New Brand
@@ -93,6 +117,7 @@ or
 ```bash
 solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 ```
+
 ---
 
 ## Offboarding a Brand
@@ -147,6 +172,7 @@ or
 ```bash
 solara offboard -k YOUR_BRAND_KEY
 ```
+
 ---
 
 ## Switching Brands
@@ -171,8 +197,7 @@ Click the **Switch** button.
 </p>
 <br>
 
-> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
-> facilitating the switch to the current brand to apply the new changes.
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand to apply the new changes.
 
 ### Switch With Terminal
 
@@ -193,12 +218,12 @@ or
 ```bash
 solara switch -k YOUR_BRAND_KEY
 ```
+
 ---
 
 ## Doctor
 
-This feature automatically detects issues in application or brand configurations, performing health checks to ensure
-optimal conditions.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
 
 You can run **Doctor** using one of the following methods:
 
@@ -234,6 +259,7 @@ or
 ```bash
 solara doctor -k YOUR_BRAND_KEY
 ```
+
 ---
 
 ## Global Options
