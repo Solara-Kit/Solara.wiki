@@ -97,7 +97,7 @@ You can onboard a new brand using one of the following methods:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brands Management" width="1000"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
    </p>
    <br>
 

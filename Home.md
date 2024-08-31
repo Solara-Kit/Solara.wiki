@@ -5,6 +5,7 @@
 - [Getting Started](#getting-started): Essential instructions to help you get started with Solara.
 - [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management): Comprehensive documentation for the brand management.
 - [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configurations.
+- [Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics): Comprehensive documentation for the advanced topics.
 
 
 ---
@@ -27,7 +28,7 @@ To begin using Solara, follow these steps:
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Configuration Settings" width="1000"/>
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
      <br/>
    </p>
    <br>
