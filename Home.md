@@ -22,7 +22,7 @@ To begin using Solara, follow these steps:
    solara init
    ```
 
-   > After executing this command, a new folder named `solara` will be created in the root of your project. For more details, refer to the [Brands](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
+   > After executing this command, a new folder named `solara` will be created in the root of your project. For more details, refer to the [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Approach) documentation.
 
 3. **Access the Brand Dashboard**: The dashboard will open automatically after initialization. Update the brand configurations as needed, then click `Apply Changes`.
 
