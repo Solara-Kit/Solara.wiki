@@ -66,12 +66,12 @@ This approach ensures efficient management and easy access to brand-specific set
 
 ## Switching Brands
 
-Now that we understand the configuration approach, we need to know how to apply a specific brand's configurations in our codebase, allowing us to run that brand with all its specific settings. This process is called **Brand Switching** in the context of **Solara**.
+Now that we understand the solara structure, we need to know how to apply a specific brand's configurations in our codebase, allowing us to run that brand with all its specific settings. This process is called **Brand Switching** in the context of **Solara**.
 
 Upon switching, Solara performs the following important steps:
 
-- Generates the brand configuration classes and places them in the `artifacts` folders of the target project.
-- Moves the brand resources into the `artifacts` folders.
+- Generates the brand configuration components and places them in target `artifacts` folders in the target project.
+- Moves the brand resources into their target `artifacts` folders.
 - Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be referenced from the `artifacts` folder.
 
 By executing these steps, the codebase is prepared to run with the new brand configurations, including theme, app icons, brand name, and more.
@@ -105,6 +105,34 @@ config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIE
 ---
 
 ## File Structure Overview
+
+```
+solara/
+ └── brands/
+      ├── current_brand.json
+      ├── brands.json
+      └── brand1/
+            ├── android/
+            │   ├── assets/
+            │   ├── res/
+            │   ├── android_config.json
+            │   ├── brand_config.json
+            │   ├── signing.json
+            │   └── theme.json
+            │
+            ├── ios/
+            │   ├── assets/
+            │   ├── brand_config.json
+            │   ├── ios_config.json
+            │   ├── signing.json
+            │   ├── theme.json
+            │   └── ViewController.swift
+            │
+            └── shared/
+                ├── assets/
+                ├── brand_config.json
+                └── theme.json
+```
 
 ### Common Configurations
 
@@ -154,20 +182,6 @@ config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIE
 
 ### Android Brand Configurations
 
-```
-solara/
-  └── brands/
-      ├── brands.json
-      ├── current_brand.json
-      └── brand1/
-            ├── assets/
-            ├── res/
-            ├── android_config.json
-            ├── brand_config.json
-            ├── signing.json
-            └── theme.json
-```
-
 - **`assets`**: Holds the Android assets. All contents of this folder are copied to the Android `src/main/assets` folder when switching brands.
 
 - **`res`**: Contains Android resources, which may include directories like `mipmap`, `drawable`, etc.
@@ -198,34 +212,6 @@ solara/
 ---
 
 ### Flutter Brand Configurations
-
-```
-solara/
- └── brands/
-      ├── current_brand.json
-      ├── brands.json
-      └── brand1/
-            ├── android/
-            │   ├── assets/
-            │   ├── res/
-            │   ├── android_config.json
-            │   ├── brand_config.json
-            │   ├── signing.json
-            │   └── theme.json
-            │
-            ├── ios/
-            │   ├── assets/
-            │   ├── brand_config.json
-            │   ├── ios_config.json
-            │   ├── signing.json
-            │   ├── theme.json
-            │   └── ViewController.swift
-            │
-            └── shared/
-                ├── assets/
-                ├── brand_config.json
-                └── theme.json
-```
 
 - **`shared/`**: Contains configurations shared between iOS and Android platforms.
 
