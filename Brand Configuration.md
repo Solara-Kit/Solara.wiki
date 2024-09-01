@@ -116,20 +116,15 @@ solara/
             │   ├── assets/
             │   ├── res/
             │   ├── android_config.json
-            │   ├── brand_config.json
-            │   ├── signing.json
-            │   └── theme.json
+            │   └── signing.json
             │
             ├── ios/
             │   ├── assets/
-            │   ├── brand_config.json
             │   ├── ios_config.json
-            │   ├── signing.json
-            │   ├── theme.json
-            │   └── ViewController.swift
+            │   └── signing.json
             │
             └── shared/
-                ├── assets/
+                ├── assets/ // For Flutter only
                 ├── brand_config.json
                 └── theme.json
 ```
