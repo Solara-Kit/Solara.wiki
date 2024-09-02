@@ -77,7 +77,7 @@ You can onboard a new brand using one of the following methods:
     solara dashboard
     ```
 
-2. **Add Brand**: Click the **+ Add** button.
+2. **Onboard Brand**: Click the **+ Add** button.
 
    <br>
    <p align="center">
@@ -85,7 +85,7 @@ You can onboard a new brand using one of the following methods:
    </p>
    <br>
 
-3. **Brand Form**: Enter the key and name of the new brand, then click **Add Brand**.
+3. **Brand Form**: Enter the key and name of the new brand, then click **Onboard Brand**.
 
    <br>
    <p align="center">
@@ -119,6 +119,69 @@ or
 
 ```bash
 solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
+```
+
+---
+
+## Cloning a Brand
+
+Cloning a brand is typical to the onboarding except specifying an existing brand key to copy its configurations.
+
+You can clone a brand using one of the following methods:
+
+- [Solara Dashboard](#clone-with-solara-dashboard)
+- [Terminal](#clone-with-terminal)
+
+### Clone With Solara Dashboard
+
+1. **Access Solara Dashboard**: Run the following command in your terminal at the root of your project:
+
+    ```bash
+    solara dashboard
+    ```
+
+2. **Select Clone**: Click the **Clone** option.
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
+   </p>
+   <br>
+
+3. **Brand Form**: Enter the key and name of the new brand, then click **Onboard Brand**.
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="1000"/>
+   </p>
+   <br>
+
+4. **Brand Settings**: Configure the new brand settings on the **Brand Management** page by clicking on the brand.
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+   </p>
+   <br>
+
+### Clone With Terminal
+
+Execute the following command in your terminal and follow the prompts:
+
+```bash
+solara onboard -c YOUR_BRAND_KEY
+```
+
+Alternatively, specify brand details directly:
+
+```bash
+solara onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME --clone YOUR_BRAND_KEY
+```
+
+or
+
+```bash
+solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME -c YOUR_BRAND_KEY
 ```
 
 ---
