@@ -125,7 +125,7 @@ solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 ## Cloning a Brand
 
-Cloning a brand is typical to the onboarding except specifying an existing brand key to copy its configurations.
+Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand key to replicate its configurations.
 
 You can clone a brand using one of the following methods:
 
@@ -134,13 +134,21 @@ You can clone a brand using one of the following methods:
 
 ### Clone With Solara Dashboard
 
-1. **Access Solara Dashboard**: Run the following command in your terminal at the root of your project:
+1. **Open Brand Options**: Click the overflow button (three vertical dots).
+
+   <br>
+   <p align="center">
+     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+   </p>
+   <br>
+
+2. **Access Solara Dashboard**: Run the following command in your terminal at the root of your project:
 
     ```bash
     solara dashboard
     ```
 
-2. **Select Clone**: Click the **Clone** option.
+3. **Select Clone**: Click the **Clone** option.
 
    <br>
    <p align="center">
@@ -148,7 +156,7 @@ You can clone a brand using one of the following methods:
    </p>
    <br>
 
-3. **Brand Form**: Enter the key and name of the new brand, then click **Onboard Brand**.
+4. **Brand Form**: Enter the key and name of the new brand, then click **Onboard Brand**.
 
    <br>
    <p align="center">
@@ -156,7 +164,7 @@ You can clone a brand using one of the following methods:
    </p>
    <br>
 
-4. **Brand Settings**: Configure the new brand settings on the **Brand Management** page by clicking on the brand.
+5. **Brand Settings**: Configure the new brand settings on the **Brand Management** page by clicking on the brand.
 
    <br>
    <p align="center">
