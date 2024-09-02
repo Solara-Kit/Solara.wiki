@@ -183,13 +183,13 @@ solara onboard -c YOUR_BRAND_KEY
 Alternatively, specify brand details directly:
 
 ```bash
-solara onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME --clone YOUR_BRAND_KEY
+solara --clone YOUR_BRAND_KEY onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME
 ```
 
 or
 
 ```bash
-solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME -c YOUR_BRAND_KEY
+solara -c YOUR_BRAND_KEY onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 ```
 
 ---
