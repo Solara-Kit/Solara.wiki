@@ -3,23 +3,23 @@
 ## Index
 
 - [Accessing the Dashboard](#accessing-the-dashboard)
-  - [Brands Management Dashboard](#brands-management-dashboard)
-  - [A Specific Brand Management Dashboard](#a-specific-brand-management-dashboard)
+    - [Brands Management Dashboard](#brands-management-dashboard)
+    - [A Specific Brand Management Dashboard](#a-specific-brand-management-dashboard)
 - [Onboarding a New Brand](#onboarding-a-new-brand)
-  - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
-  - [Onboard With Terminal](#onboard-with-terminal)
+    - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
+    - [Onboard With Terminal](#onboard-with-terminal)
 - [Offboarding a Brand](#offboarding-a-brand)
-  - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
-  - [Offboard With Terminal](#offboard-with-terminal)
+    - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
+    - [Offboard With Terminal](#offboard-with-terminal)
 - [Switching Brands](#switching-brands)
-  - [Switch With Dashboard](#switch-with-dashboard)
-  - [Switch With Terminal](#switch-with-terminal)
+    - [Switch With Dashboard](#switch-with-dashboard)
+    - [Switch With Terminal](#switch-with-terminal)
 - [Doctor](#doctor)
-  - [Doctor With Dashboard](#doctor-with-dashboard)
-  - [Doctor With Terminal](#doctor-with-terminal)
+    - [Doctor With Dashboard](#doctor-with-dashboard)
+    - [Doctor With Terminal](#doctor-with-terminal)
 - [Terminal Aliases](#terminal-aliases)
-  - [Aliases With Dashboard](#aliases-with-dashboard)
-  - [Aliases With README.md](#aliases-with-readmemd)
+    - [Aliases With Dashboard](#aliases-with-dashboard)
+    - [Aliases With README.md](#aliases-with-readmemd)
 - [Global Options](#global-options)
 
 ---
@@ -59,6 +59,24 @@ or
 ```bash
 solara dashboard -p 8001
 ```
+
+---
+
+## Checking Solara Status
+
+To check the current status of Solara, run the following command in your terminal:
+
+```bash
+solara status
+```
+
+You should see output similar to the example below:
+
+   <br>
+<div align="center">
+  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/solara_status.png?raw=true" alt="Solara Status" width="1000"/>
+</div>
+   <br>
 
 ---
 
@@ -125,7 +143,8 @@ solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 ## Cloning a Brand
 
-Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand key to replicate its configurations.
+Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand
+key to replicate its configurations.
 
 You can clone a brand using one of the following methods:
 
@@ -271,7 +290,8 @@ Click the **Switch** button.
 </p>
 <br>
 
-> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear, facilitating the switch to the current brand to apply the new changes.
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
+> facilitating the switch to the current brand to apply the new changes.
 
 ### Switch With Terminal
 
@@ -297,7 +317,8 @@ solara switch -k YOUR_BRAND_KEY
 
 ## Doctor
 
-This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure
+optimal conditions.
 
 You can run **Doctor** using one of the following methods:
 
