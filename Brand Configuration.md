@@ -116,12 +116,12 @@ solara/
             │   ├── assets/
             │   ├── res/
             │   ├── android_config.json
-            │   └── signing.json
+            │   └── android_signing.json
             │
             ├── ios/
             │   ├── assets/
             │   ├── ios_config.json
-            │   └── signing.json
+            │   └── ios_signing.json
             │
             └── shared/
                 ├── assets/ // For Flutter only
