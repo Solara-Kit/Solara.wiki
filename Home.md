@@ -5,8 +5,8 @@
 - [Getting Started](#getting-started): Essential instructions to help you get started with Solara.
 - [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management): Comprehensive documentation for the brand management.
 - [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configurations.
-- [Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics): Comprehensive documentation for the code signing.
-- [Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing): Comprehensive documentation for the advanced topics.
+- [Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing): Comprehensive documentation for the code signing.
+- [Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics): Comprehensive documentation for the advanced topics.
 
 
 ---
