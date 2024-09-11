@@ -326,7 +326,7 @@ solara import -c /path/to/brand1-solara-configurations.json /path/to/brand2-sola
 Alternatively, you can use this command:
 
 ```bash
-solara export --configurations /path/to/brand1-solara-configurations.json /path/to/brand2-solara-configurations.json
+solara import --configurations /path/to/brand1-solara-configurations.json /path/to/brand2-solara-configurations.json
 ```
 
 ---
