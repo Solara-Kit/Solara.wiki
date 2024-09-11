@@ -5,9 +5,13 @@
 - [Accessing the Dashboard](#accessing-the-dashboard)
     - [Brands Management Dashboard](#brands-management-dashboard)
     - [A Specific Brand Management Dashboard](#a-specific-brand-management-dashboard)
+- [Checking Solara Status](#checking-solara-status)
 - [Onboarding a New Brand](#onboarding-a-new-brand)
     - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
     - [Onboard With Terminal](#onboard-with-terminal)
+- [Cloning a Brand](#cloning-a-brand)
+    - [Clone With Solara Dashboard](#clone-with-solara-dashboard)
+    - [Clone With Terminal](#clone-with-terminal)
 - [Offboarding a Brand](#offboarding-a-brand)
     - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
     - [Offboard With Terminal](#offboard-with-terminal)
@@ -143,8 +147,7 @@ solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 ## Cloning a Brand
 
-Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand
-key to replicate its configurations.
+Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand key to replicate its configurations.
 
 You can clone a brand using one of the following methods:
 
@@ -317,8 +320,7 @@ solara switch -k YOUR_BRAND_KEY
 
 ## Doctor
 
-This feature automatically detects issues in application or brand configurations, performing health checks to ensure
-optimal conditions.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
 
 You can run **Doctor** using one of the following methods:
 
