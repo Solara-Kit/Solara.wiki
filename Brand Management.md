@@ -7,23 +7,30 @@
     - [A Specific Brand Management Dashboard](#a-specific-brand-management-dashboard)
 - [Checking Solara Status](#checking-solara-status)
 - [Onboarding a New Brand](#onboarding-a-new-brand)
-    - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
-    - [Onboard With Terminal](#onboard-with-terminal)
+    - [Onboard Using Solara Dashboard](#onboard-using-solara-dashboard)
+    - [Onboard Using Terminal](#onboard-using-terminal)
 - [Switching Brands](#switching-brands)
-    - [Switch With Dashboard](#switch-with-dashboard)
-    - [Switch With Terminal](#switch-with-terminal)
+    - [Switch Using Dashboard](#switch-using-dashboard)
+    - [Switch Using Terminal](#switch-using-terminal)
 - [Cloning a Brand](#cloning-a-brand)
-    - [Clone With Solara Dashboard](#clone-with-solara-dashboard)
-    - [Clone With Terminal](#clone-with-terminal)
+    - [Clone Using Solara Dashboard](#clone-using-solara-dashboard)
+    - [Clone Using Terminal](#clone-using-terminal)
+- [Export Brand](#export-brand)
+    - [Export Using Solara Dashboard](#export-using-solara-dashboard)
+    - [Export Using Terminal](#export-using-terminal)
+    - [Clone Using Terminal](#clone-using-terminal)
+- [Import Brand](#import-brand)
+    - [Import Using Solara Dashboard](#import-using-solara-dashboard)
+    - [Import Using Terminal](#import-using-terminal)
 - [Offboarding a Brand](#offboarding-a-brand)
-    - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
-    - [Offboard With Terminal](#offboard-with-terminal)
+    - [Offboard Using Solara Dashboard](#offboard-using-solara-dashboard)
+    - [Offboard Using Terminal](#offboard-using-terminal)
 - [Doctor](#doctor)
-    - [Doctor With Dashboard](#doctor-with-dashboard)
-    - [Doctor With Terminal](#doctor-with-terminal)
+    - [Doctor Using Dashboard](#doctor-using-dashboard)
+    - [Doctor Using Terminal](#doctor-using-terminal)
 - [Terminal Aliases](#terminal-aliases)
-    - [Aliases With Dashboard](#aliases-with-dashboard)
-    - [Aliases With README.md](#aliases-with-readmemd)
+    - [Aliases Using Dashboard](#aliases-using-dashboard)
+    - [Aliases Using README.md](#aliases-using-readmemd)
 - [Global Options](#global-options)
 
 ---
@@ -88,10 +95,10 @@ You should see output similar to the example below:
 
 You can onboard a new brand using one of the following methods:
 
-- [Solara Dashboard](#onboard-with-solara-dashboard)
-- [Terminal](#onboard-with-terminal)
+- [Solara Dashboard](#onboard-using-solara-dashboard)
+- [Terminal](#onboard-using-terminal)
 
-### Onboard With Solara Dashboard
+### Onboard Using Solara Dashboard
 
 1. **Access Solara Dashboard**: Run the following command in your terminal at the root of your project:
 
@@ -123,7 +130,7 @@ You can onboard a new brand using one of the following methods:
    </p>
    <br>
 
-### Onboard With Terminal
+### Onboard Using Terminal
 
 Execute the following command in your terminal and follow the prompts:
 
@@ -154,10 +161,10 @@ Switching is essential when:
 
 You can switch brands using one of the following methods:
 
-- [Solara Dashboard](#switch-with-dashboard)
-- [Terminal](#switch-with-terminal)
+- [Solara Dashboard](#switch-using-dashboard)
+- [Terminal](#switch-using-terminal)
 
-### Switch With Dashboard
+### Switch Using Dashboard
 
 Click the **Switch** button.
 
@@ -170,7 +177,7 @@ Click the **Switch** button.
 > After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
 > facilitating the switch to the current brand to apply the new changes.
 
-### Switch With Terminal
+### Switch Using Terminal
 
 Execute the following command in your terminal and follow the prompts:
 
@@ -194,14 +201,15 @@ solara switch -k YOUR_BRAND_KEY
 
 ## Cloning a Brand
 
-Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand key to replicate its configurations.
+Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand
+key to replicate its configurations.
 
 You can clone a brand using one of the following methods:
 
-- [Solara Dashboard](#clone-with-solara-dashboard)
-- [Terminal](#clone-with-terminal)
+- [Solara Dashboard](#clone-using-solara-dashboard)
+- [Terminal](#clone-using-terminal)
 
-### Clone With Solara Dashboard
+### Clone Using Solara Dashboard
 
 1. **Open Brand Options**: Click the overflow button (three vertical dots).
 
@@ -241,7 +249,7 @@ You can clone a brand using one of the following methods:
    </p>
    <br>
 
-### Clone With Terminal
+### Clone Using Terminal
 
 Execute the following command in your terminal and follow the prompts:
 
@@ -252,13 +260,74 @@ solara onboard -c YOUR_BRAND_KEY
 Alternatively, specify brand details directly:
 
 ```bash
-solara --clone YOUR_BRAND_KEY onboard --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME
+solara onboard --clone YOUR_BRAND_KEY_TO_CLONE --brand_key YOUR_BRAND_KEY --brand_name YOUR_BRAND_NAME
 ```
 
 or
 
 ```bash
-solara -c YOUR_BRAND_KEY onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
+solara onboard -c YOUR_BRAND_KEY_TO_CLONE -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
+```
+
+---
+
+# Export Brand
+
+Solara offers export functiontionality to be able to share the brand with team memebrs. Exporting will create a new JSON
+file for the selected brand.
+
+You can export a brand using one of the following methods:
+
+- [Solara Dashboard](#export-using-solara-dashboard)
+- [Terminal](#export-using-terminal)
+
+### Export Using Solara Dashboard
+
+To export using the Solara Dashboard, simply click the export button like below:
+
+<p align="center">
+  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+</p>
+
+### Export Using Terminal
+
+To export via the terminal, execute the following command:
+
+```bash
+solara export -k brand1 brand2 brand3 -d /path/to/export
+```
+
+Alternatively, you can use this command:
+
+```bash
+solara export --brand_keys brand1 brand2 brand3 --directory /path/to/export
+```
+
+# Import Brand
+
+You can import a brand using one of the following methods:
+
+- [Solara Dashboard](#import-using-solara-dashboard)
+- [Terminal](#import-using-terminal)
+
+### Import Using Solara Dashboard
+
+To import a brand, visit
+the [Solara Online Dashboard](https://solara-kit.github.io/Solara/brand/brand.html?source=remote). For detailed
+instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard).
+
+### Import Using Terminal
+
+To import via the terminal, execute the following command:
+
+```bash
+solara import -c /path/to/brand1-solara-configurations.json /path/to/brand2-solara-configurations.json
+```
+
+Alternatively, you can use this command:
+
+```bash
+solara export --configurations /path/to/brand1-solara-configurations.json /path/to/brand2-solara-configurations.json
 ```
 
 ---
@@ -267,10 +336,10 @@ solara -c YOUR_BRAND_KEY onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 You can offboard a brand using one of the following methods:
 
-- [Solara Dashboard](#offboard-with-solara-dashboard)
-- [Terminal](#offboard-with-terminal)
+- [Solara Dashboard](#offboard-using-solara-dashboard)
+- [Terminal](#offboard-using-terminal)
 
-### Offboard With Solara Dashboard
+### Offboard Using Solara Dashboard
 
 1. **Open Brand Options**: Click the overflow button (three vertical dots).
 
@@ -296,7 +365,7 @@ You can offboard a brand using one of the following methods:
    </p>
    <br>
 
-### Offboard With Terminal
+### Offboard Using Terminal
 
 Execute the following command in your terminal and follow the prompts:
 
@@ -320,14 +389,15 @@ solara offboard -k YOUR_BRAND_KEY
 
 ## Doctor
 
-This feature automatically detects issues in application or brand configurations, performing health checks to ensure optimal conditions.
+This feature automatically detects issues in application or brand configurations, performing health checks to ensure
+optimal conditions.
 
 You can run **Doctor** using one of the following methods:
 
-- [Solara Dashboard](#doctor-with-dashboard)
-- [Terminal](#doctor-with-terminal)
+- [Solara Dashboard](#doctor-using-dashboard)
+- [Terminal](#doctor-using-terminal)
 
-### Doctor With Dashboard
+### Doctor Using Dashboard
 
 Click the **Doctor** option.
 
@@ -337,7 +407,7 @@ Click the **Doctor** option.
 </p>
 <br>
 
-### Doctor With Terminal
+### Doctor Using Terminal
 
 #### Running Doctor for All Brands
 
@@ -365,10 +435,10 @@ For easy CLI usage, Solara generates terminal aliases for Solara commands.
 
 You can browse **Terminal Aliases** using one of the following methods:
 
-- [Solara Dashboard](#aliases-with-dashboard)
-- [README.md](#aliases-with-readmemd)
+- [Solara Dashboard](#aliases-using-dashboard)
+- [README.md](#aliases-using-readmemd)
 
-### Aliases With Dashboard
+### Aliases Using Dashboard
 
 1. **Open Brand Options**: Click the overflow button (three vertical dots).
 
@@ -386,7 +456,7 @@ You can browse **Terminal Aliases** using one of the following methods:
    </p>
    <br>
 
-### Aliases With README.md
+### Aliases Using README.md
 
 Navigate to `/solara/.solara/aliases/README.md` and you'll find all available aliases. For example:
 
