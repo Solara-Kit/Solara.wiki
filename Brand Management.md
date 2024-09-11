@@ -9,15 +9,15 @@
 - [Onboarding a New Brand](#onboarding-a-new-brand)
     - [Onboard With Solara Dashboard](#onboard-with-solara-dashboard)
     - [Onboard With Terminal](#onboard-with-terminal)
+- [Switching Brands](#switching-brands)
+    - [Switch With Dashboard](#switch-with-dashboard)
+    - [Switch With Terminal](#switch-with-terminal)
 - [Cloning a Brand](#cloning-a-brand)
     - [Clone With Solara Dashboard](#clone-with-solara-dashboard)
     - [Clone With Terminal](#clone-with-terminal)
 - [Offboarding a Brand](#offboarding-a-brand)
     - [Offboard With Solara Dashboard](#offboard-with-solara-dashboard)
     - [Offboard With Terminal](#offboard-with-terminal)
-- [Switching Brands](#switching-brands)
-    - [Switch With Dashboard](#switch-with-dashboard)
-    - [Switch With Terminal](#switch-with-terminal)
 - [Doctor](#doctor)
     - [Doctor With Dashboard](#doctor-with-dashboard)
     - [Doctor With Terminal](#doctor-with-terminal)
@@ -145,6 +145,53 @@ solara onboard -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 ---
 
+## Switching Brands
+
+Switching is essential when:
+
+- Moving between brands
+- Updating brand configurations to apply changes
+
+You can switch brands using one of the following methods:
+
+- [Solara Dashboard](#switch-with-dashboard)
+- [Terminal](#switch-with-terminal)
+
+### Switch With Dashboard
+
+Click the **Switch** button.
+
+<br>
+<p align="center">
+ <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+</p>
+<br>
+
+> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
+> facilitating the switch to the current brand to apply the new changes.
+
+### Switch With Terminal
+
+Execute the following command in your terminal and follow the prompts:
+
+```bash
+solara switch
+```
+
+Alternatively, specify the brand key:
+
+```bash
+solara switch --brand_key YOUR_BRAND_KEY
+```
+
+or
+
+```bash
+solara switch -k YOUR_BRAND_KEY
+```
+
+---
+
 ## Cloning a Brand
 
 Cloning a brand during the onboarding process is standard, with the exception that you need to specify an existing brand key to replicate its configurations.
@@ -267,53 +314,6 @@ or
 
 ```bash
 solara offboard -k YOUR_BRAND_KEY
-```
-
----
-
-## Switching Brands
-
-Switching is essential when:
-
-- Moving between brands
-- Updating brand configurations to apply changes
-
-You can switch brands using one of the following methods:
-
-- [Solara Dashboard](#switch-with-dashboard)
-- [Terminal](#switch-with-terminal)
-
-### Switch With Dashboard
-
-Click the **Switch** button.
-
-<br>
-<p align="center">
- <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
-</p>
-<br>
-
-> After changing brand configurations on the **Brand Management** page, the **Apply Changes** button will appear,
-> facilitating the switch to the current brand to apply the new changes.
-
-### Switch With Terminal
-
-Execute the following command in your terminal and follow the prompts:
-
-```bash
-solara switch
-```
-
-Alternatively, specify the brand key:
-
-```bash
-solara switch --brand_key YOUR_BRAND_KEY
-```
-
-or
-
-```bash
-solara switch -k YOUR_BRAND_KEY
 ```
 
 ---
