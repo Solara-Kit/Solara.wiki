@@ -4,7 +4,7 @@
 
 - [Getting Started](#getting-started): Essential instructions to help you get started with Solara.
 - [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management): Comprehensive documentation for the brand management.
-- [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configurations.
+- [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configuration.
 - [Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing): Comprehensive documentation for the code signing.
 - [Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics): Comprehensive documentation for the advanced topics.
 
@@ -33,6 +33,8 @@ To begin using Solara, follow these steps:
      <br/>
    </p>
    <br>
+
+   > Execute `solara dashboard` in your terminal to open the dashboard at anytime.
 
 4. **Install the App**: Deploy the app on your target simulator or device.
 

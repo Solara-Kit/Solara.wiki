@@ -62,6 +62,8 @@ Every brand is represented with a `key` and `name` in `solara/brands.json`:
 
 - **name**: Used for identifying the brand within Solara only. It can contain spaces, numbers, or any symbol, and it is not used in the product app.
 
+    > It's important to note that the key and name are used exclusively within the Solara context and do not impact the final product. The actual brand configurations, including the name, are stored in the brand configuration files.
+
 This approach ensures efficient management and easy access to brand-specific settings.
 
 ## Switching Brands
