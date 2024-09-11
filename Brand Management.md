@@ -272,8 +272,8 @@ solara onboard -c YOUR_BRAND_KEY_TO_CLONE -k YOUR_BRAND_KEY -n YOUR_BRAND_NAME
 
 # Export Brand
 
-Solara offers export functiontionality to be able to share the brand with team memebrs. Exporting will create a new JSON
-file for the selected brand.
+Solara provides an export functionality that allows you to share your brand with team members.
+By exporting, you can create a new JSON file for the selected brand.
 
 You can export a brand using one of the following methods:
 
