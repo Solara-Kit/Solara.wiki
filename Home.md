@@ -2,12 +2,12 @@
 
 ## Wiki Index
 
-- [Getting Started](#getting-started): Essential instructions to help you get started with Solara.
-- [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management): Comprehensive documentation for the brand management.
-- [Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration): Comprehensive documentation for the brand configuration.
-- [Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing): Comprehensive documentation for the code signing.
-- [Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics): Comprehensive documentation for the advanced topics.
-
+- **[Getting Started](#getting-started)**: Essential instructions to help you begin your journey with Solara.
+- **[Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)**: In-depth documentation for managing your brand effectively.
+- **[Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)**: Comprehensive guidance on utilizing the online dashboard for managing brand configurations effectively.
+- **[Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration)**: Detailed guidance on configuring your brand settings.
+- **[Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing)**: Comprehensive documentation on the code signing process for your brands.
+- **[Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics)**: Explore advanced features and configurations to enhance your Solara experience.
 
 ---
 
