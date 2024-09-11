@@ -1,6 +1,6 @@
 # Online Dashboard
 
-Solara simplifies the management of your brand configurations, enabling you to access and update them anytime, anywhere.
+[Solara Online Dashboard](https://solara-kit.github.io/Solara/brand/brand.html?source=remote) simplifies the management of your brand configurations, enabling you to access and update them anytime, anywhere.
 
 With Solara, all teams—beyond just technical ones—are empowered to take charge. For instance, customer success teams often handle the onboarding of new brands, requiring them to customize configurations based on specific client needs, such as theme colors. This process allows them to create tailored brand experiences that can be sent to clients for approval or further adjustments.
 
