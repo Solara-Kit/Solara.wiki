@@ -18,7 +18,6 @@
 - [Export Brand](#export-brand)
     - [Export Using Solara Dashboard](#export-using-solara-dashboard)
     - [Export Using Terminal](#export-using-terminal)
-    - [Clone Using Terminal](#clone-using-terminal)
 - [Import Brand](#import-brand)
     - [Import Using Solara Dashboard](#import-using-solara-dashboard)
     - [Import Using Terminal](#import-using-terminal)
