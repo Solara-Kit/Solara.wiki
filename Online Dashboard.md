@@ -8,8 +8,6 @@ Once finalized, the customer success team can easily hand off the brand assets t
 
 Our intuitive online dashboard ensures that teams can customize brands effortlessly, whenever and wherever they need.
 
-You can select a JSON file containing brand configurations that were exported using Solara.
-
 <p align="center">
   <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/online-dashb0ard.png?raw=true" alt="Online Dashboard" width="1000"/>
   <br/>
