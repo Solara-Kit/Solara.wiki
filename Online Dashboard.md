@@ -40,7 +40,7 @@ Alternatively, you can create a new brand configuration from scratch.
 
 ## Brand Details
 
-Upon selecting any option, a new sheet will prompt you for the brand details. Key details include:
+Upon selecting any option, a new sheet will prompt you for the brand details. The details include:
 
 1. **Brand Key**: A unique identifier for the brand. All brand-specific commands depend on this key. It must start with a letter and cannot contain spaces. Configurations are stored in a folder named after this key.
 
