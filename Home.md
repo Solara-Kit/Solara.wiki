@@ -45,7 +45,7 @@ To begin using Solara, follow these steps:
 To install Solara, add the following line to your application's Gemfile:
 
 ```ruby
-gem 'solara'
+gem 'solara', '~> 0.2.0'
 ```
 
 Then execute:

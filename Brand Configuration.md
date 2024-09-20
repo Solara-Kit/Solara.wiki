@@ -19,10 +19,11 @@ Upon initialization, as detailed in the [Getting Started](https://github.com/Sol
 ```
 my_app/
   └── solara/
-        └── brands/
-              ├── brands.json
-              ├── current_brand.json
-              └── INITIAL_BRAND_KEY_HERE
+        └── brand/
+            └── brands/
+                  ├── brands.json
+                  ├── current_brand.json
+                  └── INITIAL_BRAND_KEY_HERE
 ```
 
 It's important to understand the approach used by Solara for managing dynamic configurations. Solara organizes all dynamic configurations for each brand within a dedicated folder named after the brand's key (e.g., `brand1/`). The brands, such as `brand1/`, `brand2/`, etc., are located inside the brands folder, all encapsulated in the `solara/` folder in the project's root directory.
@@ -30,15 +31,16 @@ It's important to understand the approach used by Solara for managing dynamic co
 ```
 my_app/
   └── solara/
-        └── brands/
-              ├── brands.json
-              ├── current_brand.json
-              ├── brand1/
-              ├── brand2/
-              ├── brand3/
-              ├── brand4/
-              ├── key../
-              └── key../
+        └── brand/
+            └── brands/
+                  ├── brands.json
+                  ├── current_brand.json
+                  ├── brand1/
+                  ├── brand2/
+                  ├── brand3/
+                  ├── brand4/
+                  ├── key../
+                  └── key../
 ```
 
 Every brand is represented with a `key` and `name` in `solara/brands.json`:
@@ -110,25 +112,26 @@ config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIE
 
 ```
 solara/
- └── brands/
-      ├── current_brand.json
-      ├── brands.json
-      └── brand1/
-            ├── android/
-            │   ├── assets/
-            │   ├── res/
-            │   ├── android_config.json
-            │   └── android_signing.json
-            │
-            ├── ios/
-            │   ├── assets/
-            │   ├── ios_config.json
-            │   └── ios_signing.json
-            │
-            └── shared/
-                ├── assets/ // For Flutter only
-                ├── brand_config.json
-                └── theme.json
+ └── brand/
+     └── brands/
+          ├── current_brand.json
+          ├── brands.json
+          └── brand1/
+                ├── android/
+                │   ├── assets/
+                │   ├── res/
+                │   ├── android_config.json
+                │   └── android_signing.json
+                │
+                ├── ios/
+                │   ├── assets/
+                │   ├── ios_config.json
+                │   └── ios_signing.json
+                │
+                └── shared/
+                    ├── assets/ // For Flutter only
+                    ├── brand_config.json
+                    └── theme.json
 ```
 
 ### Common Configurations
