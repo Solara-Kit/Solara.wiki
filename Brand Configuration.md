@@ -4,7 +4,7 @@
 ## Index
 - [Initialization](#initialization)
 - [Switching Brands](#switching-brands)
-- [Configuration Injection Approach](#configurations-injection-approach)
+- [Configuration Injection Approach](#configuration-injection-approach)
 - [File Structure Overview](#file-structure-overview)
   - [Common Configurations](#common-configurations)
   - [iOS Brand Configurations](#ios-brand-configurations)
