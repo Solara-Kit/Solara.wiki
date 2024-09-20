@@ -74,9 +74,9 @@ Now that we understand the solara structure, we need to know how to apply a spec
 
 Upon switching, Solara performs the following important steps:
 
-- Generates the brand configuration components and places them in target `artifacts` folders in the target project.
-- Moves the brand resources into their target `artifacts` folders.
-- Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be referenced from the `artifacts` folder.
+- Generates the brand configuration components and places them in target `solara_artifacts` folders in the target project.
+- Moves the brand resources into their target `solara_artifacts` folders.
+- Dynamically injects configurations into the target project (e.g., iOS). For instance, the AppIcon in iOS should be referenced from the `solara_artifacts` folder.
 
 By executing these steps, the codebase is prepared to run with the new brand configurations, including theme, app icons, brand name, and more.
 
@@ -88,7 +88,7 @@ By executing these steps, the codebase is prepared to run with the new brand con
 
 Solara doesn't hardcode the configurations of the brand in the target code. Instead, it references the dynamic configurations from the auto-generated files. Let's explain this with an example in Android and another in iOS.
 
-- In Android, the generated dynamic configurations are located in `artifacts/brand.properties`. When we need to change a configuration such as `applicationId`, Solara generates this to reference the configurations from `brand.properties`.
+- In Android, the generated dynamic configurations are located in `solara_artifacts/brand.properties`. When we need to change a configuration such as `applicationId`, Solara generates this to reference the configurations from `brand.properties`.
 
 ```groovy
 defaultConfig {
@@ -98,7 +98,7 @@ defaultConfig {
 }
 ```
 
-- In iOS, the generated dynamic configurations are located in `Artifacts/Brand.xcconfig`. This config is set as the base config for all Xcode configurations. When we need to change a configuration such as `PRODUCT_BUNDLE_IDENTIFIER`, Solara generates this to reference the configurations from `Brand.xcconfig`.
+- In iOS, the generated dynamic configurations are located in `SolaraArtifacts/Brand.xcconfig`. This config is set as the base config for all Xcode configurations. When we need to change a configuration such as `PRODUCT_BUNDLE_IDENTIFIER`, Solara generates this to reference the configurations from `Brand.xcconfig`.
 
 ```xcode
 config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIER)'
