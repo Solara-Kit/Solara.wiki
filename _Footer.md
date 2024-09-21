@@ -1,0 +1,1 @@
+Achieve excellence! Don't just avoid errors!
