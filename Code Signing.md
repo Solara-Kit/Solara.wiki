@@ -19,14 +19,23 @@ You can set code signing details using one of the following methods:
 
 Open `android_signing.json` and set the configurations.
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/android-sgining-file-structure-diagram.png" alt="Diagram" width="1000"/>
+</p>
+<br>
+
+<!--
 ```
 solara/
- └── brands/
-      ├── brands.json
-      └── YOUR_BRAND_KEY/
-            └── android/
-                  └── android_signing.json
+ └── brand/
+     └── brands/
+          ├── brands.json
+          └── YOUR_BRAND_KEY/
+                └── android/
+                      └── android_signing.json
 ```
+-->
 
 ## iOS Signing
 
@@ -45,15 +54,25 @@ You can set code signing details using one of the following methods:
 
 Open `ios_signing.json` and set the configurations.
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/ios-sgining-file-structure-diagram.png?raw=true" alt="Diagram" width="1000"/>
+</p>
+<br>
+
+<!--
 ```
 solara/
- └── brands/
-      ├── brands.json
-      └── YOUR_BRAND_KEY/
-            └── ios/
-                  └── ios_signing.json
+ └── brand/
+     └── brands/
+          ├── brands.json
+          └── YOUR_BRAND_KEY/
+                └── ios/
+                      └── ios_signing.json
 ```
+-->
 
 ## Conclusion
 
-With Solara, managing code signing for your applications is straightforward, whether you choose to use the dashboard or configuration files. Make sure to set your details accurately to ensure a smooth signing process!
+With Solara, managing code signing for your applications is straightforward, whether you choose to use the dashboard or
+configuration files. Make sure to set your details accurately to ensure a smooth signing process!
