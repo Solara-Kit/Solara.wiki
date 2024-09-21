@@ -17,6 +17,13 @@
 
 Upon initialization, as detailed in the [Getting Started](https://github.com/Solara-Toolkit/Solara/wiki) section, Solara generates a `solara/` folder in the project's root directory:
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-compact-dir-diagram.png" alt="Diagram" width="500"/>
+</p>
+<br>
+
+<!--
 ```
 my_app/
   └── solara/
@@ -26,9 +33,17 @@ my_app/
                   ├── current_brand.json
                   └── INITIAL_BRAND_KEY_HERE
 ```
+-->
 
 It's important to understand the approach used by Solara for managing dynamic configurations. Solara organizes all dynamic configurations for each brand within a dedicated folder named after the brand's key (e.g., `brand1/`). The brands, such as `brand1/`, `brand2/`, etc., are located inside the brands folder, all encapsulated in the `solara/` folder in the project's root directory.
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-full-dir-diagram.png" alt="Diagram" width="500"/>
+</p>
+<br>
+
+<!--
 ```
 my_app/
   └── solara/
@@ -43,6 +58,7 @@ my_app/
                   ├── key../
                   └── key../
 ```
+-->
 
 Every brand is represented with a `key` and `name` in `solara/brands.json`:
 
@@ -111,6 +127,13 @@ config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = '$(PRODUCT_BUNDLE_IDENTIFIE
 
 ## File Structure Overview
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-dir-structure-diagram.png" alt="Diagram" width="500"/>
+</p>
+<br>
+
+<!--
 ```
 solara/
  └── brand/
@@ -134,6 +157,7 @@ solara/
                     ├── brand_config.json
                     └── theme.json
 ```
+-->
 
 ### Common Configurations
 
@@ -223,4 +247,3 @@ solara/
 ### Summary
 
 This structured overview of the Solara approach to brand configuration ensures that all necessary steps and file structures are clearly outlined, facilitating easier implementation and understanding for developers.
-```
