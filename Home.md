@@ -1,21 +1,21 @@
 # Welcome to the Solara Wiki!
 
-## Wiki Index
+## Table of Contents
 
-- **[Getting Started](#getting-started)**: Essential instructions to help you begin your journey with Solara.
-- **[Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)**: In-depth documentation for managing your brand effectively.
-- **[Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)**: Comprehensive guidance on utilizing the online dashboard for managing brand configurations effectively.
-- **[Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration)**: Detailed guidance on configuring your brand settings.
-- **[Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing)**: Comprehensive documentation on the code signing process for your brands.
-- **[Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics)**: Explore advanced features and configurations to enhance your Solara experience.
+- **[Getting Started](#getting-started)**: Essential instructions to kickstart your journey with Solara.
+- **[Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)**: Comprehensive documentation on effective brand management.
+- **[Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
+- **[Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration)**: In-depth instructions for configuring your brand settings.
+- **[Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
+- **[Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.
 
 ---
 
 ## Getting Started
 
-To begin using Solara, follow these steps:
+Follow these steps to begin using Solara:
 
-1. **Install the Gem**: See the [Installation](#installation) section below for details.
+1. **Install the Gem**: Refer to the [Installation](#installation) section below for detailed instructions.
 
 2. **Run the Initialization Command**:
 
@@ -23,9 +23,9 @@ To begin using Solara, follow these steps:
    solara init
    ```
 
-   > After executing this command, a new folder named `solara` will be created in the root of your project. For more details, refer to the [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management) documentation.
+   > This command creates 2 new folders named `solara` and `.solara` in the root of your project. For more details, see the [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management) documentation.
 
-3. **Access the Brand Dashboard**: The dashboard will open automatically after initialization. Update the brand configurations as needed, then click `Apply Changes`.
+3. **Access the Brand Dashboard**: The dashboard opens automatically after initialization. Update your brand configurations as necessary, and click `Apply Changes`.
 
    <br>
    <p align="center">
@@ -34,7 +34,7 @@ To begin using Solara, follow these steps:
    </p>
    <br>
 
-   > Execute `solara dashboard` in your terminal to open the dashboard at anytime.
+   > You can also access the dashboard at any time by executing `solara dashboard` in your terminal. Please refer to [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management) for detailed instructions.
 
 4. **Install the App**: Deploy the app on your target simulator or device.
 
@@ -62,4 +62,6 @@ $ gem install solara
 
 ---
 
-Explore the Wiki for more information on effectively using Solara! If you have any questions or need further assistance, feel free to reach out.
+## Need Help?
+
+Explore the Wiki for more information on effectively using Solara! If you have any questions or need further assistance, feel free to reach out. We're here to help!
