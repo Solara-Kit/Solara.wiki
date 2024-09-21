@@ -1,7 +1,8 @@
 
 # Brand Configuration
 
-## Index
+## Table of Contents
+
 - [Initialization](#initialization)
 - [Switching Brands](#switching-brands)
 - [Configuration Injection Approach](#configuration-injection-approach)

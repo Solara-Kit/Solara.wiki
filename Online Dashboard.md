@@ -14,7 +14,7 @@ Our intuitive online dashboard ensures that teams can customize brands effortles
   <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/online-dashb0ard.png?raw=true" alt="Online Dashboard" width="1000"/>
 </div>
 
-## Index
+## Table of Contents
 
 1. [Brands Options](#brands-options)
    - [JSON File](#json-file)
