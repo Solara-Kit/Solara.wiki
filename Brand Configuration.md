@@ -149,11 +149,14 @@ solara/
                 │
                 ├── ios/
                 │   ├── assets/
+                │   ├── xcassets/
                 │   ├── ios_config.json
                 │   └── ios_signing.json
                 │
+                ├── flutter/
+                │   └── assets/
+                │
                 └── shared/
-                    ├── assets/ // For Flutter only
                     ├── brand_config.json
                     └── theme.json
 ```
