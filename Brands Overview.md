@@ -4,7 +4,7 @@ Here's a detailed description of each element in the provided directory structur
 
 <br>
 <p align="center">
-  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-full-dir-diagram.png" alt="Diagram" width="500"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-full-dir-diagram.png" alt="Diagram" width="300"/>
 </p>
 <br>
 
