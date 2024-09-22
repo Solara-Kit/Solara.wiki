@@ -21,7 +21,7 @@
 
 To open the online dashboard, visit
 the [Solara Online Dashboard](https://solara-kit.github.io/Solara/brand/brand.html?source=remote). For full details,
-refer to the [Online Dashboard documentation](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard).
+refer to the [Online Dashboard documentation](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard).
 
 ### Local Dashboard
 
@@ -69,7 +69,7 @@ solara dashboard -p 8001
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
    </p>
    <br>
 
@@ -77,7 +77,7 @@ solara dashboard -p 8001
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="1000"/>
    </p>
    <br>
 
@@ -85,7 +85,7 @@ solara dashboard -p 8001
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
    </p>
    <br>
 
@@ -97,7 +97,7 @@ To switch to a different brand, click the **Switch** button.
 
 <br>
 <p align="center">
- <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+ <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
 </p>
 <br>
 
@@ -112,7 +112,7 @@ To switch to a different brand, click the **Switch** button.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
    </p>
    <br>
 
@@ -120,7 +120,7 @@ To switch to a different brand, click the **Switch** button.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
    </p>
    <br>
 
@@ -128,7 +128,7 @@ To switch to a different brand, click the **Switch** button.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/onboard_brand.png?raw=true" alt="Onboard Brand" width="1000"/>
    </p>
    <br>
 
@@ -136,7 +136,7 @@ To switch to a different brand, click the **Switch** button.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
    </p>
    <br>
 
@@ -147,7 +147,7 @@ To switch to a different brand, click the **Switch** button.
 To export a brand, click the export button as shown below:
 
 <p align="center">
-  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
 </p>
 
 ---
@@ -156,7 +156,7 @@ To export a brand, click the export button as shown below:
 
 To import a brand, visit
 the [Solara Online Dashboard](https://solara-kit.github.io/Solara/brand/brand.html?source=remote). For detailed
-instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard).
+instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard).
 
 ---
 
@@ -166,7 +166,7 @@ instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Too
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
    </p>
    <br>
 
@@ -174,7 +174,7 @@ instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Too
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
    </p>
    <br>
 
@@ -182,7 +182,7 @@ instructions, refer to the [Online Dashboard Wiki](https://github.com/Solara-Too
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Confirm Offboard" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/confirm_offboard.png?raw=true" alt="Confirm Offboard" width="1000"/>
    </p>
    <br>
 
@@ -194,7 +194,7 @@ To perform a health check, click the **Doctor** option.
 
 <br>
 <p align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
+    <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_options.png?raw=true" alt="Brand Options" width="1000"/>
 </p>
 <br>
 
@@ -210,7 +210,7 @@ Terminal aliases provide shortcut access to common and brand-specific commands. 
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brands_management.png?raw=true" alt="Brands Management" width="1000"/>
    </p>
    <br>
 
@@ -218,6 +218,6 @@ Terminal aliases provide shortcut access to common and brand-specific commands. 
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/terminal_aliases.png?raw=true" alt="Terminal Aliases" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/terminal_aliases.png?raw=true" alt="Terminal Aliases" width="1000"/>
    </p>
    <br>

@@ -25,7 +25,7 @@ solara status
 You should see output similar to the example below:
 
 <div align="center">
-  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/solara_status.png?raw=true" alt="Solara Status" width="1000"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/solara_status.png?raw=true" alt="Solara Status" width="1000"/>
 </div>
 
 ---
@@ -179,11 +179,11 @@ solara doctor -k YOUR_BRAND_KEY
 ### Example: Switch Without Verbose
 
 <div align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Switch Verbose False" width="1000"/>
+    <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_false.png?raw=true" alt="Switch Verbose False" width="1000"/>
 </div>
 
 ### Example: Switch With Verbose
 
 <div align="center">
-    <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Switch Verbose True" width="1000"/>
+    <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/terminal/switch_verbose_true.png?raw=true" alt="Switch Verbose True" width="1000"/>
 </div>

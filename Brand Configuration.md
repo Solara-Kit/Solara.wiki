@@ -15,7 +15,7 @@
 
 ## Initialization
 
-Upon initialization, as detailed in the [Getting Started](https://github.com/Solara-Toolkit/Solara/wiki) section, Solara generates a `solara/` folder in the project's root directory:
+Upon initialization, as detailed in the [Getting Started](https://github.com/Solara-Kit/Solara/wiki) section, Solara generates a `solara/` folder in the project's root directory:
 
 <br>
 <p align="center">

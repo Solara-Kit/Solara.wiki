@@ -12,7 +12,7 @@ You can set code signing details using one of the following methods:
 ### Android Signing With Dashboard
 
 <p align="center">
-  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/android_signing.png?raw=true" alt="Android Signing Dashboard" width="1000"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/android_signing.png?raw=true" alt="Android Signing Dashboard" width="1000"/>
 </p>
 
 ### Android Signing With Config File
@@ -47,7 +47,7 @@ You can set code signing details using one of the following methods:
 ### iOS Signing With Dashboard
 
 <p align="center">
-  <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/ios_signing.png?raw=true" alt="iOS Signing Dashboard" width="1000"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/ios_signing.png?raw=true" alt="iOS Signing Dashboard" width="1000"/>
 </p>
 
 ### iOS Signing With Config File

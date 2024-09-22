@@ -3,11 +3,11 @@
 ## Table of Contents
 
 - **[Getting Started](#getting-started)**: Essential instructions to kickstart your journey with Solara.
-- **[Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)**: Comprehensive documentation on effective brand management.
-- **[Brand Configuration](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Configuration)**: In-depth instructions for configuring your brand settings.
-- **[Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
-- **[Code Signing](https://github.com/Solara-Toolkit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
-- **[Advanced Topics](https://github.com/Solara-Toolkit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.
+- **[Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)**: Comprehensive documentation on effective brand management.
+- **[Brand Overview](https://github.com/Solara-Kit/Solara/wiki/Brands-Overview)**: In-depth guide for understadning the Solara brands.
+- **[Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
+- **[Code Signing](https://github.com/Solara-Kit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
+- **[Advanced Topics](https://github.com/Solara-Kit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.
 
 ---
 
@@ -23,18 +23,18 @@ Follow these steps to begin using Solara:
    solara init
    ```
 
-   > This command creates 2 new folders named `solara` and `.solara` in the root of your project. For more details, see the [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management) documentation.
+   > This command creates 2 new folders named `solara` and `.solara` in the root of your project. For more details, see the [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management) documentation.
 
 3. **Access the Brand Dashboard**: The dashboard opens automatically after initialization. Update your brand configurations as necessary, and click `Apply Changes`.
 
    <br>
    <p align="center">
-     <img src="https://github.com/Solara-Toolkit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
+     <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/brand_management.png?raw=true" alt="Brand Management" width="1000"/>
      <br/>
    </p>
    <br>
 
-   > You can also access the dashboard at any time by executing `solara dashboard` in your terminal. Please refer to [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management) for detailed instructions.
+   > You can also access the dashboard at any time by executing `solara dashboard` in your terminal. Please refer to [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management) for detailed instructions.
 
 4. **Install the App**: Deploy the app on your target simulator or device.
 

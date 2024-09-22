@@ -40,7 +40,7 @@ Key tools include:
 - **solara doctor**: Diagnoses and troubleshoots any issues within your brand setup.
 - And Additional commands for advanced management tasks.
 
-> For full documentation, check [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)
+> For full documentation, check [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)
 
 #### Local Dashboard
 
@@ -53,7 +53,7 @@ include:
 - **Edit brand**: Modify brand details directly within the dashboard.
 - And Additional tools to enhance brand management efficiency.
 
-> For full documentation, check [Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Brand-Management)
+> For full documentation, check [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)
 
 #### Online Dashboard
 
@@ -66,7 +66,7 @@ management capabilities, enabling access from anywhere. Key functionalities incl
 - **Export brand**: Download brand data for backup or transfer.
 - And Further options for comprehensive brand management in the cloud.
 
-> For full documentation, check [Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)
+> For full documentation, check [Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)
 
 These tools collectively empower you to effectively manage and streamline your brand operations, whether you prefer
 command-line interactions, local interfaces, or online access.
@@ -77,8 +77,8 @@ command-line interactions, local interfaces, or online access.
 
 For comprehensive documentation on the **Solara Dashboard**, please refer to the following resources:
 
-- [Dashboard Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/Dashboard-Brand-Management)
-- [Online Dashboard](https://github.com/Solara-Toolkit/Solara/wiki/Online-Dashboard)
-- [CLI Brand Management](https://github.com/Solara-Toolkit/Solara/wiki/CLI-Brand-Management)
+- [Dashboard Brand Management](https://github.com/Solara-Kit/Solara/wiki/Dashboard-Brand-Management)
+- [Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)
+- [CLI Brand Management](https://github.com/Solara-Kit/Solara/wiki/CLI-Brand-Management)
 
 These links provide essential guidance for effectively managing your brand configurations.
