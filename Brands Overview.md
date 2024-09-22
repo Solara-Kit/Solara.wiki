@@ -1,0 +1,103 @@
+Here's a detailed description of each element in the provided directory structure for the `solara` project:
+
+## Directory Structure Overview
+
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-full-dir-diagram.png" alt="Diagram" width="500"/>
+</p>
+<br>
+
+<!--
+```
+your_project/
+└── solara/
+    └── brand/
+        ├── global/
+        │   └── fonts/
+        └── brands/
+            ├── current_brand.json
+            ├── brands.json
+            └── brand1/
+                ├── android/
+                │   ├── assets/
+                │   ├── res/
+                │   ├── android_config.json
+                │   └── android_signing.json
+                │
+                ├── ios/
+                │   ├── assets/
+                │   ├── ios_config.json
+                │   └── ios_signing.json
+                │
+                ├── flutter/
+                │   └── assets/
+                │
+                └── shared/
+                    ├── brand_config.json
+                    └── theme.json
+```
+-->
+
+### Elements Breakdown
+
+#### `solara/`
+This is the root directory for Solara.
+
+#### `brand/`
+Contains all the brand-specific configurations and resources.
+
+##### `global/`
+This directory holds configurations or resources that are applicable across all brands.
+
+- **`fonts/`**: A folder designated for global font files used by multiple brands.
+
+##### `brands/`
+This directory contains configuration files and assets specific to each brand.
+
+- **`current_brand.json`**: Stores the data of the currently selected brand, which assists in internal management within Solara.
+
+- **`brands.json`**: A list of all brands with their unique keys and names. Each brand is defined by:
+  - **`key`**: A unique identifier for each brand, used in commands and configurations.
+  - **`name`**: A human-readable name for the brand used within the Solara context.
+
+###### `brand1/`
+This subdirectory contains all configurations and assets related to a specific brand identified by its key (in this case, `brand1`).
+
+- **`android/`**: Contains Android-specific configurations and resources.
+
+  - **`assets/`**: Holds miscellaneous assets for the Android app.
+  - **`res/`**: Contains Android resource files (e.g., images, layouts).
+  - **`android_config.json`**: Basic configuration settings for the Android app, including:
+    - `packageName`: The unique package identifier for the app.
+    - `versionName`: The version displayed to users.
+    - `versionCode`: The internal version code used by the system.
+    - `sourceSets`: A list of source sets used in the project.
+  - **`android_signing.json`**: Configuration for code signing, which includes:
+    - `storeFile`: Path to the keystore file.
+    - `keyAlias`: Alias for the key within the keystore.
+    - `storePassword`: Password for the keystore.
+    - `keyPassword`: Password for the key.
+
+- **`ios/`**: Contains iOS-specific configurations and resources.
+
+  - **`assets/`**: Holds miscellaneous assets for the iOS app. Designed to hold any specific files you need to customize.
+  - **`xcassets/`**: Holds iOS assets such as app icons and launch images.
+  - **`ios_config.json`**: Basic configuration settings for the iOS app, including:
+    - `PRODUCT_BUNDLE_IDENTIFIER`: Unique identifier for the app.
+    - `MARKETING_VERSION`: User-facing version number.
+    - `BUNDLE_VERSION`: Build version number.
+    - `APL_MRCH_ID`: Marketing identifier.
+  - **`ios_signing.json`**: Configuration for iOS code signing, similar to Android signing.
+
+- **`flutter/`**: Contains Flutter-specific configurations and resources.
+
+  - **`assets/`**: Holds miscellaneous assets for the Flutter app.
+
+- **`shared/`**: Contains configurations and assets that may be shared across platforms.
+
+  - **`brand_config.json`**: Central hub for brand-specific settings that can include various parameters and configurations.
+  - **`theme.json`**: Defines the brand's color scheme for light and dark themes, including primary and error colors.
+
+### Summary
+This structure allows for efficient management of multiple brands within a single project, making it easy to switch between brands and customize configurations for different platforms (Flutter, iOS, Android, and Web). Each brand's settings and assets are organized methodically, ensuring clarity and accessibility.
