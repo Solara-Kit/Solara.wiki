@@ -135,7 +135,7 @@ The Flutter fonts are transferred to the `./assets/solara_fonts/` directory, and
 
 ### Android Fonts
 
-The Android fonts are transferred to the ./app/src/main/solara_artifacts/font/ directory. The files are renamed to lower snake case format
+The Android fonts are transferred to the `./app/src/main/solara_artifacts/font/` directory. The files are renamed to lower snake case format
 to comply with Android resource guidelines.
 
 ### iOS Fonts
