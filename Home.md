@@ -1,5 +1,8 @@
 # Welcome to the Solara Wiki!
 
+[![Gem Version](https://badge.fury.io/rb/solara.svg)](https://badge.fury.io/rb/solara)
+![Version](https://img.shields.io/badge/ruby-3.0.0-blue)
+
 ## Table of Contents
 
 - **[Getting Started](#getting-started)**: Essential instructions to kickstart your journey with Solara.
@@ -23,9 +26,9 @@ Follow these steps to begin using Solara:
    solara init
    ```
 
-   > This command creates 2 new folders named `solara` and `.solara` in the root of your project. For more details, see the [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management) documentation.
+   > This command creates two folders: `solara` and `.solara` in the root of your project. For more details, see the [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management) documentation.
 
-3. **Access the Brand Dashboard**: The dashboard opens automatically after initialization. Update your brand configurations as necessary, and click `Apply Changes`.
+3. **Access the Brand Dashboard**: The dashboard opens automatically after initialization. Update your brand configurations as necessary and click `Apply Changes`.
 
    <br>
    <p align="center">
@@ -34,7 +37,7 @@ Follow these steps to begin using Solara:
    </p>
    <br>
 
-   > You can also access the dashboard at any time by executing `solara dashboard` in your terminal. Please refer to [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management) for detailed instructions.
+   > You can also access the dashboard at any time by executing `solara dashboard` in your terminal. For detailed instructions, please refer to [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management).
 
 4. **Install the App**: Deploy the app on your target simulator or device.
 
@@ -87,39 +90,33 @@ Before installing Solara, ensure you have Ruby installed. The minimum required v
 
 To install **Solara**, add the following line to your application's Gemfile:
 
-```ruby
-# Load the version file
-require_relative 'solara/lib/solara/version'
-
-# Access the version
-puts "The current Solara version is: #{Solara::VERSION}"
+```text
+gem 'solara', 'x.y.z'
 ```
 
-```ruby
-gem 'solara', '~> 0.2.0'
-```
+Make sure to replace `x.y.z` with the latest version number shown in the badge below:
 
-Your Gemfile should look like this:
+[![Gem Version](https://badge.fury.io/rb/solara.svg)](https://badge.fury.io/rb/solara)
 
-```ruby
+Your Gemfile should look like this, incorporating the actual version:
+
+```text
 source 'https://rubygems.org'
 
-gem 'solara', '~> 0.2.0'
+gem 'solara', '~> 1.2.3'
 # Add any other dependencies
 ```
 
 Then execute the following [Bundler](https://bundler.io/) command in your terminal:
 
 ```bash
-$ bundle install
+bundle install
 ```
 
 Alternatively, you can install it directly using:
 
 ```bash
-$ gem install solara
+gem install solara
 ```
 
-## Need Help?
-
-Explore the Wiki for more information on effectively using Solara! If you have any questions or need further assistance, feel free to reach out. We're here to help!
+#### Need Help?Explore the Wiki for more information on effectively using Solara! If you have any questions or need further assistance, feel free to reach out. We're here to help!
