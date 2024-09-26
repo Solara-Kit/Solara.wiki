@@ -4,7 +4,7 @@
 
 - **[Getting Started](#getting-started)**: Essential instructions to kickstart your journey with Solara.
 - **[Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)**: Comprehensive documentation on effective brand management.
-- **[Brand Overview](https://github.com/Solara-Kit/Solara/wiki/Brands-Overview)**: In-depth guide for understadning the Solara brands.
+- **[Brand Overview](https://github.com/Solara-Kit/Solara/wiki/Brands-Overview)**: In-depth guide for understanding the Solara brands.
 - **[Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
 - **[Code Signing](https://github.com/Solara-Kit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
 - **[Advanced Topics](https://github.com/Solara-Kit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.
@@ -40,15 +40,75 @@ Follow these steps to begin using Solara:
 
 ---
 
-## Installation
+### Ruby Installation
 
-To install Solara, add the following line to your application's Gemfile:
+Before installing Solara, ensure you have Ruby installed. The minimum required version is **3.0.0**.
+
+#### macOS
+
+1. **Using Homebrew**:
+   If you have Homebrew installed, you can easily install Ruby with:
+   ```bash
+   brew install ruby
+   ```
+
+2. **Using rbenv** (recommended for version management):
+   ```bash
+   brew install rbenv
+   rbenv install 3.0.0
+   rbenv global 3.0.0
+   ```
+
+#### Linux
+
+1. **Using APT (Debian/Ubuntu)**:
+   ```bash
+   sudo apt update
+   sudo apt install ruby3.0
+   ```
+
+2. **Using rbenv** (recommended):
+   ```bash
+   curl -fsSL https://github.com/rbenv/rbenv-installer/raw/main/bin/rbenv-installer | bash
+   exec $SHELL
+   rbenv install 3.0.0
+   rbenv global 3.0.0
+   ```
+
+#### Windows
+
+1. **Using RubyInstaller**:
+   Download and install RubyInstaller from the [RubyInstaller website](https://rubyinstaller.org/). Make sure to select the version that is `3.0.0` or higher.
+
+2. **Using WSL (Windows Subsystem for Linux)**:
+   If you prefer a Unix-like environment, you can install WSL and follow the Linux instructions above.
+
+### Solara Installation
+
+To install **Solara**, add the following line to your application's Gemfile:
+
+```ruby
+# Load the version file
+require_relative 'solara/lib/solara/version'
+
+# Access the version
+puts "The current Solara version is: #{Solara::VERSION}"
+```
 
 ```ruby
 gem 'solara', '~> 0.2.0'
 ```
 
-Then execute:
+Your Gemfile should look like this:
+
+```ruby
+source 'https://rubygems.org'
+
+gem 'solara', '~> 0.2.0'
+# Add any other dependencies
+```
+
+Then execute the following [Bundler](https://bundler.io/) command in your terminal:
 
 ```bash
 $ bundle install
@@ -59,8 +119,6 @@ Alternatively, you can install it directly using:
 ```bash
 $ gem install solara
 ```
-
----
 
 ## Need Help?
 
