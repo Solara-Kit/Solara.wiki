@@ -5,6 +5,13 @@ The Solara Management Tools Diagram below illustrates these tools:
 
 #### Solara Management Tools Diagram
 
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-management-tools-diagram.png?raw=true" alt="Diagram" width="700"/>
+</p>
+<br>
+
+<!--
 ```
       +-----------------------------------------------------------------------+
       |                          Solara Management Tools                      |
@@ -26,6 +33,7 @@ The Solara Management Tools Diagram below illustrates these tools:
       +------------------------+     +-----------------+     +----------------+
 
 ```
+-->
 
 Here’s a brief description of each tool in the [Solara Management Tools Diagram](#solara-management-tools-diagram):
 
@@ -40,7 +48,7 @@ Key tools include:
 - **solara doctor**: Diagnoses and troubleshoots any issues within your brand setup.
 - And Additional commands for advanced management tasks.
 
-> For full documentation, check [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)
+> For full documentation, check [CLI Brand Management](https://github.com/Solara-Kit/Solara/wiki/CLI-Brand-Management)
 
 #### Local Dashboard
 
@@ -53,7 +61,7 @@ include:
 - **Edit brand**: Modify brand details directly within the dashboard.
 - And Additional tools to enhance brand management efficiency.
 
-> For full documentation, check [Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)
+> For full documentation, check [Dashboard Brand Management](https://github.com/Solara-Kit/Solara/wiki/Dashboard-Brand-Management)
 
 #### Online Dashboard
 
