@@ -7,7 +7,7 @@
 
 - **[Getting Started](#getting-started)**: Essential instructions to kickstart your journey with Solara.
 - **[Brand Management](https://github.com/Solara-Kit/Solara/wiki/Brand-Management)**: Comprehensive documentation on effective brand management.
-- **[Brand Overview](https://github.com/Solara-Kit/Solara/wiki/Brands-Overview)**: In-depth guide for understanding the Solara brands.
+- **[Brands Overview](https://github.com/Solara-Kit/Solara/wiki/Brands-Overview)**: In-depth guide for understanding the Solara brands.
 - **[Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
 - **[Code Signing](https://github.com/Solara-Kit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
 - **[Advanced Topics](https://github.com/Solara-Kit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.

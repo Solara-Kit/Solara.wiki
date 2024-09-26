@@ -99,5 +99,48 @@ This subdirectory contains all configurations and assets related to a specific b
   - **`brand_config.json`**: Central hub for brand-specific settings that can include various parameters and configurations.
   - **`theme.json`**: Defines the brand's color scheme for light and dark themes, including primary and error colors.
 
+
+# Fonts
+
+The font files are located in `solara/brand/brands/BRAND_KEY/global/fonts`. When switching brands, the fonts are transferred to the appropriate destinations based on the project. The diagram below illustrates the final destinations for each project:
+
+<br>
+<p align="center">
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-fonts-diagram.png?raw=true" alt="Diagram" width="700"/>
+</p>
+<br>
+
+<!--
+
+```
+      +---------------------------------------------------------------------------------------------------------+
+      |                                             global/fonts                                                |
+      +---------------------------------------------------------------------------------------------------------+
+                   |                                      |                                       |
+                   v                                      v                                       v
+      +----------------------+       +-----------------------------------------+       +------------------------+
+      |         Flutter      |       |                 Android                 |       |         ios            |
+      +----------------------+       +-----------------------------------------+       +------------------------+
+                   |                                      |                                       |
+                   v                                      v                                       v
+      +------------------------+     +-----------------------------------------+       +------------------------+
+      | ./assets/solara_fonts/ |     |  ./app/src/main/solara_artifacts/font/  |       | SolaraArtifacts/Fonts/ |
+      +------------------------+     +-----------------------------------------+       +------------------------+
+```
+-->
+
+### Flutter Fonts
+
+The Flutter fonts are transferred to the `./assets/solara_fonts/` directory, and the files are automatically referenced in `pubspec.yml`.
+
+### Android Fonts
+
+The Android fonts are transferred to the ./app/src/main/solara_artifacts/font/ directory. The files are renamed to lower snake case format
+to comply with Android resource guidelines.
+
+### iOS Fonts
+
+The iOS fonts are transferred to the `SolaraArtifacts/Fonts/` directory, and the files are automatically referenced in `Info.plist`.
+
 ### Summary
 This structure allows for efficient management of multiple brands within a single project, making it easy to switch between brands and customize configurations for different platforms (Flutter, iOS, Android, and Web). Each brand's settings and assets are organized methodically, ensuring clarity and accessibility.
