@@ -121,7 +121,7 @@ project:
 
 <br>
 <p align="center">
-  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-fonts-diagram.png?raw=true" alt="Diagram" width="700"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/diagram/solara-fonts-diagram.png?raw=true" alt="Diagram" width="1000"/>
 </p>
 <br>
 
