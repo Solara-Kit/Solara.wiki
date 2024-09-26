@@ -55,7 +55,7 @@ This directory holds configurations or resources that are applicable across all 
 
 - **`fonts/`**: A folder designated for global font files used by multiple brands.
 
-> For full documentation, check the [Solara Fonts](#solara-fonts) section.
+> For full documentation, check the [Solara Fonts](#solara-fonts-guide) section.
 
 ##### `brands/`
 
@@ -108,11 +108,47 @@ case, `brand1`).
 
     - **`brand_config.json`**: Central hub for brand-specific settings that can include various parameters and
       configurations.
+      - `brandName`: Brand name in a mandatory field in `brand_config.json`. For full documentation, check the [Brand Name Localization Guide](#brand-name-localization-guide) section.
     - **`theme.json`**: Defines the brand's color scheme for light and dark themes, including primary and error colors.
 
 ---
 
-# Solara Fonts
+# Brand Name Localization Guide
+
+The **brand name** is the name displayed to users, such as the app name on iOS and Android.
+You can specify the brand name in `brand_config.json` as follows:
+
+```json
+{
+    "brandName": "BRAND_NAME_HERE"
+}
+```
+
+This serves as the default name. To localize it, follow the platform-specific instructions below.
+
+## iOS Brand Name Localization
+
+To localize the brand name in iOS:
+
+1. Switch to the desired brand.
+2. Open your Xcode project and navigate to `InfoPlist.xcstrings`.
+3. Add your desired localizations for `CFBundleDisplayName`.
+4. After editing, copy `InfoPlist.xcstrings` to the appropriate directory in `solara/brand/brands`.
+
+> **Note:** The default language of `CFBundleDisplayName` is overridden by the name specified in `brand_config.json`. Other localizations should only be added in `InfoPlist.xcstrings`.
+
+For comprehensive guidance on Xcode String Catalog, refer to the [iOS Localization Documentation](https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog).
+
+## Android Brand Name Localization
+
+To localize the brand name for Android:
+
+1. Navigate to `solara/brand/brands/BRAND_KEY/android/res/`.
+2. Add the desired localization under the `values` directory. For example, to localize the name into **Arabic**, create a folder named `values-ar` and add your localized `strings.xml` file there.
+
+> For detailed information on Android localization, please check the [Localize your app](https://developer.android.com/guide/topics/resources/localization) documentation.
+
+# Solara Fonts Guide
 
 The font files are located in `solara/brand/brands/BRAND_KEY/global/fonts`. When switching brands, the fonts are
 transferred
