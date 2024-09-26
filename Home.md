@@ -84,7 +84,7 @@ Before installing Solara, ensure you have Ruby installed. The minimum required v
    Download and install RubyInstaller from the [RubyInstaller website](https://rubyinstaller.org/). Make sure to select the version that is `3.0.0` or higher.
 
 2. **Using WSL (Windows Subsystem for Linux)**:
-   If you prefer a Unix-like environment, you can install WSL and follow the Linux instructions above.
+   If you prefer a Unix-like environment, you can install WSL and follow the [Linux](#linux) instructions above.
 
 ### Solara Installation
 
