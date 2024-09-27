@@ -71,7 +71,7 @@ This will set up everything you need to get started.
 
 #### [Unit Testing](#unit-testing)
 
-Unit testing focuses on verifying the behavior of individual functions within a single class. For example, `solara/lib/solara_cli_spec.rb` tests the functionality of each method in the `CLI` class.
+Unit testing focuses on verifying the behavior of individual functions within a single class. For example, [solara/lib/solara_cli_spec.rb](https://github.com/Solara-Kit/Solara/blob/main/solara/lib/spec/solara_cli_spec.rb) tests the functionality of each method in the `CLI` class.
 
 #### [Integration Testing](#integration-testing)
 
