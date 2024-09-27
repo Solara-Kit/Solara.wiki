@@ -59,7 +59,7 @@ bundle install
 
 This will set up everything you need to get started.
 
-> For complete details, please refer to the Infinite repository. [Infinite](https://github.com/Solara-Kit/Infinite).
+> For complete details, please refer to the [Infinite](https://github.com/Solara-Kit/Infinite) repository.
 
 # Testing
 
