@@ -69,11 +69,11 @@ This will set up everything you need to get started.
 
 ### Types of Testing
 
-#### [Unit Testing](#unit-testing)
+#### Unit Testing
 
 Unit testing focuses on verifying the behavior of individual functions within a single class. For example, [solara/lib/solara_cli_spec.rb](https://github.com/Solara-Kit/Solara/blob/main/solara/lib/spec/solara_cli_spec.rb) tests the functionality of each method in the `CLI` class.
 
-#### [Integration Testing](#integration-testing)
+#### Integration Testing
 
 Integration testing evaluates the runtime behavior of the entire gem. The `TestLab` repository ([GitHub - TestLab](https://github.com/Solara-Kit/TestLab)) contains the projects necessary for running these tests. The tests are executed within a cloned environment. For specific implementation details, refer to [solara_manager_integration_spec.rb](https://github.com/Solara-Kit/Solara/blob/main/solara/lib/spec/solara_manager_integration_spec.rb).
 
