@@ -38,7 +38,20 @@ bundle exec install
 
 To run Solara on your local machine, clone the example project from [Infinite](https://github.com/Solara-Kit/Infinite).
 
-Ensure that both Solara and Infinite reside in the same root folder. Then, execute:
+
+```bash
+git clone https://github.com/Solara-Kit/Infinite.git
+```
+
+Ensure that both Solara and Infinite reside in the same root folder.
+
+```text
+parent-folder/
+    ├── solara/
+    └── infinite/
+```
+
+Then, execute:
 
 ```bash
 bundle install
