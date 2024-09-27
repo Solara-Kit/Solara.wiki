@@ -11,6 +11,7 @@
 - **[Online Dashboard](https://github.com/Solara-Kit/Solara/wiki/Online-Dashboard)**: Detailed guidance on using the online dashboard for brand configurations.
 - **[Code Signing](https://github.com/Solara-Kit/Solara/wiki/Code-Signing)**: Complete documentation on the code signing process for your brands.
 - **[Advanced Topics](https://github.com/Solara-Kit/Solara/wiki/Advanced-Topics)**: Discover advanced features and configurations to enhance your Solara experience.
+- **[Solara Development](https://github.com/Solara-Kit/Solara/wiki/Solara-Development)**: Detailed guidance on developing Solara.
 
 ---
 
