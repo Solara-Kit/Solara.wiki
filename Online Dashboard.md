@@ -11,7 +11,7 @@ Once finalized, the customer success team can easily hand off the brand assets t
 Our intuitive online dashboard ensures that teams can customize brands effortlessly, whenever and wherever they need.
 
 <div align="center">
-  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/online-dashb0ard.png?raw=true" alt="Online Dashboard" width="1000"/>
+  <img src="https://github.com/Solara-Kit/Solara/blob/main/etc/screenshots/dashboard/online-dashboard.png?raw=true" alt="Online Dashboard" width="1000"/>
 </div>
 
 ## Table of Contents
